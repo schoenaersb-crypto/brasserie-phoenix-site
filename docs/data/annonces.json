@@ -3,6 +3,10 @@
   "actif": true,
   "annonces": [
     {
+      "ton": "info",
+      "texte": { "fr": "Formule lunch de la semaine (17,90 €) : poireau confit et brûlé, mojama de Santa Pola · rouget de Santa Pola, céleri-rave et pomme verte · filet d'agneau rôti, jus aux olives noires · mousse au fromage frais, orange de la Vega Baja", "nl": "Lunchformule van de week (17,90 €): gekonfijte en geschroeide prei, mojama uit Santa Pola · rode mul uit Santa Pola, knolselder en groene appel · geroosterde lamsfilet, jus met zwarte olijven · luchtige mousse van verse kaas, sinaasappel uit de Vega Baja", "es": "Fórmula lunch de la semana (17,90 €): puerro confitado y quemado, mojama de Santa Pola · salmonete de Santa Pola, apionabo y manzana verde · lomo de cordero asado, jugo de aceitunas negras · mousse de queso fresco, naranja de la Vega Baja", "en": "Lunch set menu of the week (€17.90): confit and charred leek, Santa Pola mojama · Santa Pola red mullet, celeriac and green apple · roast lamb fillet, black olive jus · light fresh-cheese mousse, Vega Baja orange" }
+    },
+    {
       "ton": "fete",
       "texte": { "fr": "Tous les mardis soir : soirée spéciale avec DJ Kavari — carte et menus classiques disponibles 🎶", "nl": "Elke dinsdagavond: speciale avond met DJ Kavari — volledige kaart en menu's beschikbaar 🎶", "es": "Todos los martes por la noche: velada especial con DJ Kavari — carta y menús clásicos disponibles 🎶", "en": "Every Tuesday evening: special night with DJ Kavari — full menu and classic dishes available 🎶" }
     },
