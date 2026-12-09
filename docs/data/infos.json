@@ -29,21 +29,21 @@
         "lignes": [
           {
             "jours": {
-              "fr": "Jeudi – Mardi",
-              "nl": "Donderdag – Dinsdag",
-              "es": "Jueves – Martes",
-              "en": "Thursday – Tuesday"
+              "fr": "Jeudi – Lundi",
+              "nl": "Donderdag – Maandag",
+              "es": "Jueves – Lunes",
+              "en": "Thursday – Monday"
             },
             "heures": "11:00 – 00:00"
           },
           {
             "jours": {
-              "fr": "Mardi soir · spécial DJ Kavari",
-              "nl": "Dinsdagavond · special met DJ Kavari",
-              "es": "Martes noche · especial con DJ Kavari",
-              "en": "Tuesday evening · special with DJ Kavari"
+              "fr": "Mardi · midi et soir (DJ Kavari le soir)",
+              "nl": "Dinsdag · middag en avond (DJ Kavari 's avonds)",
+              "es": "Martes · mediodía y noche (DJ Kavari por la noche)",
+              "en": "Tuesday · lunch and dinner (DJ Kavari in the evening)"
             },
-            "heures": "18:00 – 00:00"
+            "heures": "11:00 – 00:00"
           },
           {
             "jours": {
