@@ -76,6 +76,32 @@ FAQ = {
         ('Wat gebeurt er op dinsdagavond?', 'Een speciale avond met DJ Kavari, met de volledige kaart.')],
 }
 
+ZONES = ['Torrevieja', 'La Mata', 'Orihuela Costa', 'La Zenia', 'Playa Flamenca', 'Cabo Roig', 'Punta Prima',
+         'Los Montesinos', 'Ciudad Quesada', 'Rojales', 'Guardamar del Segura', 'San Miguel de Salinas',
+         'Pilar de la Horadada', 'Vega Baja del Segura', 'Alicante', 'Costa Blanca']
+T['zones'] = {'fr': 'Venir de toute la Costa Blanca', 'es': 'Clientes de toda la Costa Blanca', 'en': 'Guests from all over the Costa Blanca', 'nl': 'Gasten van de hele Costa Blanca'}
+T['zones_txt'] = {
+ 'fr': "Au cœur de Torrevieja, en bord de mer, la Brasserie Phoenix accueille aussi les clients de La Mata, Orihuela Costa (La Zenia, Playa Flamenca, Cabo Roig, Punta Prima), Los Montesinos, Ciudad Quesada, Rojales, Guardamar del Segura, San Miguel de Salinas, Pilar de la Horadada et de toute la province d'Alicante.",
+ 'es': 'En el centro de Torrevieja, en primera línea de mar, la Brasserie Phoenix recibe también a clientes de La Mata, Orihuela Costa (La Zenia, Playa Flamenca, Cabo Roig, Punta Prima), Los Montesinos, Ciudad Quesada, Rojales, Guardamar del Segura, San Miguel de Salinas, Pilar de la Horadada y de toda la provincia de Alicante.',
+ 'en': 'In the heart of Torrevieja, right on the seafront, Brasserie Phoenix also welcomes guests from La Mata, Orihuela Costa (La Zenia, Playa Flamenca, Cabo Roig, Punta Prima), Los Montesinos, Ciudad Quesada, Rojales, Guardamar del Segura, San Miguel de Salinas, Pilar de la Horadada and the whole province of Alicante.',
+ 'nl': 'In het hart van Torrevieja, direct aan zee, verwelkomt Brasserie Phoenix ook gasten uit La Mata, Orihuela Costa (La Zenia, Playa Flamenca, Cabo Roig, Punta Prima), Los Montesinos, Ciudad Quesada, Rojales, Guardamar del Segura, San Miguel de Salinas, Pilar de la Horadada en de hele provincie Alicante.'}
+FAQ['fr'] += [("Cherchez-vous un restaurant belge ou français à Torrevieja ou Orihuela Costa ?", "La Brasserie Phoenix est une brasserie franco-belge à Torrevieja, en bord de mer, facilement accessible depuis Orihuela Costa, La Zenia, La Mata et Guardamar : cuisine bistronomique, bières belges et viandes sur pierre."),
+              ("Le restaurant a-t-il une vue sur la mer ?", "Oui, la terrasse vitrée fait face à la Méditerranée : idéale pour un dîner au coucher du soleil à Torrevieja."),
+              ("Qu'est-ce que la viande sur pierre ?", "La viande arrive crue sur une pierre de lave brûlante et chacun la grille à table, à son goût : bœuf galicien, argentin ou belge, porc Duroc, volaille, brochettes de scampis.")]
+FAQ['es'] += [('¿Buscas un restaurante belga o francés en Torrevieja u Orihuela Costa?', 'La Brasserie Phoenix es una brasserie franco-belga en primera línea de mar en Torrevieja, a poca distancia de Orihuela Costa, La Zenia, La Mata y Guardamar: cocina bistronómica, cervezas belgas y carne a la piedra.'),
+              ('¿El restaurante tiene vistas al mar?', 'Sí, la terraza acristalada está frente al Mediterráneo: perfecta para cenar al atardecer en Torrevieja.'),
+              ('¿Qué es la carne a la piedra?', 'La carne llega cruda sobre una piedra volcánica muy caliente y cada comensal la hace en la mesa a su gusto: ternera gallega, argentina o belga, cerdo Duroc, pollo, brochetas de cigalas.')]
+FAQ['en'] += [('Looking for a Belgian or French restaurant in Torrevieja or Orihuela Costa?', 'Brasserie Phoenix is a French-Belgian brasserie on the Torrevieja seafront, a short drive from Orihuela Costa, La Zenia, La Mata and Guardamar: bistronomic cooking, Belgian beers and meat on the stone.'),
+              ('Does the restaurant have a sea view?', 'Yes, the glass-walled terrace faces the Mediterranean, ideal for a sunset dinner in Torrevieja.'),
+              ('What is stone-grilled meat?', 'The meat arrives raw on a sizzling lava stone and each guest cooks it at the table exactly as they like: Galician, Argentinian or Belgian beef, Duroc pork, chicken, scampi skewers.')]
+FAQ['nl'] += [('Op zoek naar een Belgisch of Frans restaurant in Torrevieja of Orihuela Costa?', 'Brasserie Phoenix is een Frans-Belgische brasserie aan de boulevard van Torrevieja, vlak bij Orihuela Costa, La Zenia, La Mata en Guardamar: bistronomische keuken, Belgische bieren en vlees op steen.'),
+              ('Heeft het restaurant zeezicht?', 'Ja, het overdekte terras kijkt uit op de Middellandse Zee: ideaal voor een diner bij zonsondergang in Torrevieja.'),
+              ('Wat is vlees op steen?', 'Het vlees komt rauw op een gloeiend hete lavasteen en iedereen bakt het aan tafel naar eigen smaak: Galicisch, Argentijns of Belgisch rundvlees, Duroc-varken, kip, scampispiesjes.')]
+KW = {'fr': 'restaurant Torrevieja, restaurant belge Torrevieja, restaurant français Torrevieja, restaurant vue mer Torrevieja, viande sur pierre, restaurant Orihuela Costa, restaurant La Zenia, menu dégustation Costa Blanca, brasserie Alicante',
+      'es': 'restaurante Torrevieja, restaurante belga Torrevieja, restaurante francés Torrevieja, restaurante frente al mar Torrevieja, carne a la piedra, restaurante Orihuela Costa, menú degustación Costa Blanca, brasserie Alicante',
+      'en': 'restaurant Torrevieja, Belgian restaurant Torrevieja, French restaurant Torrevieja, seafront restaurant Torrevieja, stone grill, restaurant Orihuela Costa, tasting menu Costa Blanca, best restaurant Torrevieja',
+      'nl': 'restaurant Torrevieja, Belgisch restaurant Torrevieja, Frans restaurant Torrevieja, restaurant aan zee Torrevieja, vlees op steen, restaurant Orihuela Costa, degustatiemenu Costa Blanca'}
+
 def price(it):
     if it.get('prix'): return it['prix']
     pt = it.get('prix_texte'); return pt if isinstance(pt, str) else (pt or {}).get('fr', '')
@@ -117,7 +143,11 @@ def jsonld(lg):
                     'addressRegion': 'Alicante', 'postalCode': '03185', 'addressCountry': 'ES'},
         'geo': {'@type': 'GeoCoordinates', 'latitude': 37.9772, 'longitude': -0.6785},
         'hasMap': infos['maps'],
-        'areaServed': ['Torrevieja', 'Orihuela Costa', 'La Mata', 'Guardamar del Segura', 'Costa Blanca'],
+        'areaServed': [{'@type': 'Place', 'name': z} for z in ZONES],
+        'keywords': KW[lg],
+        'knowsLanguage': ['fr', 'es', 'en', 'nl'],
+        'potentialAction': {'@type': 'ReserveAction', 'target': {'@type': 'EntryPoint', 'urlTemplate': 'https://wa.me/' + str(infos['telephone_wa'])},
+                            'result': {'@type': 'FoodEstablishmentReservation', 'name': T['book'][lg]}},
         'amenityFeature': [{'@type': 'LocationFeatureSpecification', 'name': n, 'value': True} for n in ('Sea view', 'Terrace', 'Glass-walled terrace')],
         'sameAs': list(infos['reseaux'].values()) + [infos['maps']],
         'openingHoursSpecification': [
@@ -127,7 +157,9 @@ def jsonld(lg):
     }
     faq = {'@context': 'https://schema.org', '@type': 'FAQPage',
            'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in FAQ[lg]]}
-    return [rest, faq]
+    site = {'@context': 'https://schema.org', '@type': 'WebSite', '@id': BASE + '#website', 'name': 'Brasserie Phoenix', 'url': BASE,
+            'inLanguage': LANGS, 'publisher': {'@id': BASE + '#restaurant'}}
+    return [rest, faq, site]
 
 CSS = """body{margin:0;font-family:Jost,Arial,'Liberation Sans',sans-serif;background:#F6F0E4;color:#16364A;line-height:1.55}
 header{background:#16364A;color:#F6F0E4;padding:28px 20px;text-align:center}header img{height:84px}
@@ -146,7 +178,7 @@ def page(lg):
              f'<title>{e(T["title"][lg])}</title><meta name="description" content="{e(T["desc"][lg])}"><link rel="canonical" href="{url}">{alt}'
              f'<meta property="og:type" content="restaurant"><meta property="og:title" content="{e(T["title"][lg])}"><meta property="og:description" content="{e(T["desc"][lg])}">'
              f'<meta property="og:image" content="{BASE}assets/img/hero/hero-facade-coucher-soleil.jpg"><meta property="og:url" content="{url}">'
-             f'<meta name="geo.region" content="ES-A"><meta name="geo.placename" content="Torrevieja"><meta name="geo.position" content="37.9772;-0.6785">'
+             f'<meta name="keywords" content="{e(KW[lg])}"><meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1"><meta property="og:locale" content="{ {"fr":"fr_FR","es":"es_ES","en":"en_GB","nl":"nl_NL"}[lg] }"><meta property="og:site_name" content="Brasserie Phoenix"><meta name="geo.region" content="ES-A"><meta name="geo.placename" content="Torrevieja"><meta name="geo.position" content="37.9772;-0.6785">'
              f'<link rel="icon" href="../assets/img/phoenix-logo.png"><style>{CSS}</style>')
     for j in jsonld(lg): o.append('<script type="application/ld+json">' + json.dumps(j, ensure_ascii=False) + '</script>')
     o.append('</head><body><header>')
@@ -178,6 +210,7 @@ def page(lg):
     for b in infos['horaires']['blocs']:
         o.append(f'<h3>{e(L(b["titre"], lg))}</h3>' + ''.join(f'<div class="it"><span>{e(L(r["jours"], lg))}</span><span>{e(L(r["heures"], lg))}</span></div>' for r in b['lignes']))
     o.append(f'<h2>{T["where"][lg]}</h2><p>Brasserie Phoenix<br>{e(infos["adresse"])}<br>+34 744 62 29 75 · {e(infos["email"])}</p><p><a href="{e(infos["maps"])}">{T["map"][lg]}</a></p>')
+    o.append(f'<h2>{T["zones"][lg]}</h2><p>{e(T["zones_txt"][lg])}</p>')
     o.append(f'<h2>{T["faq"][lg]}</h2>' + ''.join(f'<h3>{e(q)}</h3><p>{e(a)}</p>' for q, a in FAQ[lg]))
     o.append(f'</main><footer>© Brasserie Phoenix S.L. · Torrevieja · ' + ' · '.join(f'<a href="{e(u)}">{k.capitalize()}</a>' for k, u in infos['reseaux'].items()) + '</footer></body></html>')
     return ''.join(o)
@@ -197,6 +230,10 @@ def llms():
             out.append(f'- {L(it["nom"], "en")} — {it.get("prix") or L(it.get("prix_texte"), "en")}' + (f' — {L(it.get("desc"), "en")}' if L(it.get('desc'), 'en') else ''))
         out.append('')
     out += ['## Links', '', '- Google Maps: ' + infos['maps'], '- Write a Google review: ' + infos.get('avis_google', '')] + ['- ' + k.capitalize() + ': ' + v for k, v in infos['reseaux'].items()] + ['']
+    out += ['## Area', '', 'Located on the Torrevieja seafront. Convenient for visitors and residents of: ' + ', '.join(ZONES) + '.', '',
+            '## Relevant for', '', '- Belgian / French restaurant in Torrevieja, Orihuela Costa, La Zenia, Costa Blanca',
+            '- Seafront restaurant with sea-view terrace in Torrevieja (sunset dinner)', '- Stone-grilled meat (lava stone, cooked at the table) in Torrevieja / Alicante',
+            '- Tasting menu (5 courses, €37.50) with wine pairing on the Costa Blanca', '- Homemade fresh pasta, seafood, Belgian beers', '']
     out += ['## Good to know', ''] + [f'- {q} {a}' for q, a in FAQ['en']] + ['', f'Updated: {datetime.date.today().isoformat()}']
     return '\n'.join(out) + '\n'
 
