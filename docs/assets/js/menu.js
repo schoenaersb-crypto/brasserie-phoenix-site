@@ -244,7 +244,7 @@
     contact.appendChild(iframe);
     cont.appendChild(contact);
 
-    // Bloc horaires (3 sous-blocs : Brasserie / Cuisine / Chiringuito)
+    // Bloc horaires (Brasserie / Cuisine)
     if (i.horaires && (i.horaires.blocs || i.horaires.lignes)) {
       var h = el("div", "info-bloc");
       h.appendChild(el("h3", null, t("sections.horaires_titre") || "Horaires"));
