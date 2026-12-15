@@ -317,11 +317,20 @@
     <!-- ===== Hero cinématique (image de fond + effet Ken Burns) ===== -->
     <section id="accueil" class="hero">
       <div class="hero-media" aria-hidden="true">
-        <video class="hero-video" autoplay muted loop playsinline preload="auto"
+        <video class="hero-video" autoplay muted loop playsinline preload="metadata"
                poster="assets/img/hero/hero-facade-coucher-soleil.jpg">
           <source src="assets/video/hero-loop.webm" type="video/webm" />
           <source src="assets/video/hero-loop.mp4" type="video/mp4" />
         </video>
+        <script>
+          /* Économie de données : pas de vidéo (2,7 Mo) en mode « économie de données » ou mouvement réduit ; la photo du hero reste. */
+          (function () {
+            var v = document.querySelector(".hero-video"); if (!v) return;
+            var c = navigator.connection || {};
+            var reduit = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+            if (c.saveData || /(^|-)2g$/.test(c.effectiveType || "") || reduit) { v.removeAttribute("autoplay"); v.innerHTML = ""; v.remove(); }
+          })();
+        </script>
         <div class="hero-kenburns" style="background-image: url('assets/img/hero/hero-facade-coucher-soleil.jpg');"></div>
         <div class="hero-scrim"></div>
       </div>
