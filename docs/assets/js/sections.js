@@ -120,7 +120,11 @@
       var btn = el("button", "gal-item");
       btn.type = "button";
       btn.setAttribute("aria-label", im.legende || ("Image " + (i + 1)));
-      btn.appendChild(imgLazy(im.src, im.legende || ""));
+      // Vignette légère (assets/img/galerie/mini/) ; la photo complète s'ouvre dans la visionneuse.
+      var mini = im.src.replace("/galerie/", "/galerie/mini/");
+      var vign = imgLazy(mini, im.legende || "");
+      vign.onerror = function () { if (vign.src.indexOf("/mini/") > -1) { vign.onerror = null; vign.src = im.src; } };
+      btn.appendChild(vign);
       btn.appendChild(el("span", "gal-legende", im.legende));
       btn.addEventListener("click", function () { ouvrirLightbox(i); });
       cont.appendChild(btn);

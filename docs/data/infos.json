@@ -1,5 +1,5 @@
 {
-  "_commentaire": "Infos pratiques du restaurant. Modifier ici adresse, téléphone, horaires (3 blocs : Brasserie / Cuisine / Chiringuito), liens réseaux.",
+  "_commentaire": "Infos pratiques du restaurant. Modifier ici adresse, téléphone, horaires (2 blocs : Brasserie / Cuisine), liens réseaux.",
   "nom": "Brasserie Phoenix",
   "adresse": "Av. Desiderio Rodríguez, 37, local 10, 03185 Torrevieja, Alicante, Espagne",
   "telephone_affiche": "+34 744 62 29 75",
@@ -14,10 +14,10 @@
   },
   "horaires": {
     "note": {
-      "fr": "Salle : jeudi à mardi, midi et soir (soirée spéciale DJ Kavari le mardi) · Chiringuito : 7j/7",
-      "nl": "Zaal: donderdag t/m dinsdag, 's middags en 's avonds (speciale avond met DJ Kavari op dinsdag) · Chiringuito: 7/7",
-      "es": "Sala: de jueves a martes, mediodía y noche (velada especial con DJ Kavari los martes) · Chiringuito: todos los días",
-      "en": "Dining room: Thursday to Tuesday, lunch and dinner (special DJ Kavari night on Tuesdays) · Chiringuito: 7 days a week"
+      "fr": "Salle : jeudi à mardi, midi et soir (soirée spéciale DJ Kavari le mardi)",
+      "nl": "Zaal: donderdag t/m dinsdag, 's middags en 's avonds (speciale avond met DJ Kavari op dinsdag)",
+      "es": "Sala: de jueves a martes, mediodía y noche (velada especial con DJ Kavari los martes)",
+      "en": "Dining room: Thursday to Tuesday, lunch and dinner (special DJ Kavari night on Tuesdays)"
     },
     "blocs": [
       {
@@ -87,25 +87,6 @@
               "en": "Dinner"
             },
             "heures": "18:00 – 22:00"
-          }
-        ]
-      },
-      {
-        "titre": {
-          "fr": "Chiringuito / terrasse",
-          "nl": "Chiringuito / terras",
-          "es": "Chiringuito / terraza",
-          "en": "Chiringuito / terrace"
-        },
-        "lignes": [
-          {
-            "jours": {
-              "fr": "7j/7",
-              "nl": "7/7",
-              "es": "Todos los días",
-              "en": "Every day"
-            },
-            "heures": "11:00 – 01:00"
           }
         ]
       }
