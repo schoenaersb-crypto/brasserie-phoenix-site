@@ -760,3 +760,20 @@ body.has-cursor, body.has-cursor a, body.has-cursor .btn, body.has-cursor .gal-i
 }
 
 
+
+/* ---- Barre de réservation fixe sur téléphone ---- */
+.barre-resa { display: none; }
+@media (max-width: 759px) {
+  .barre-resa {
+    display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 39; /* sous le menu mobile (40-45) */
+    gap: 8px; padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+    background: rgba(22, 54, 74, 0.96); box-shadow: 0 -4px 18px rgba(0, 0, 0, 0.18);
+  }
+  .barre-resa a {
+    flex: 1; text-align: center; padding: 11px 6px; border-radius: var(--rayon);
+    font-weight: 600; font-size: 0.95rem; text-decoration: none;
+    color: var(--creme); border: 1px solid rgba(246, 240, 228, 0.35);
+  }
+  .barre-resa a.barre-resa-main { flex: 1.4; background: var(--cuivre); color: var(--marine); border-color: var(--cuivre); }
+  body { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
+}
