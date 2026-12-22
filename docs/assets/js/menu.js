@@ -280,7 +280,7 @@
     box.innerHTML = "";
     var libelle = t("footer.suivez");
     if (libelle) { var lab = el("span"); lab.textContent = libelle + " :"; box.appendChild(lab); }
-    var noms = { instagram: "Instagram", facebook: "Facebook", tiktok: "TikTok" };
+    var noms = { instagram: "Instagram", facebook: "Facebook", tiktok: "TikTok", tripadvisor: "Tripadvisor" };
     Object.keys(i.reseaux).forEach(function (k) {
       if (!i.reseaux[k]) return;
       var a = el("a", null, noms[k] || k);

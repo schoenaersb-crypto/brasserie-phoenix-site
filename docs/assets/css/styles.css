@@ -261,7 +261,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 .site-footer { background: var(--marine); color: var(--creme); text-align: center; padding: 40px 20px; }
 .footer-logo { width: 56px; margin: 0 auto 12px; }
 .footer-name { font-family: 'Cormorant Garamond', serif; font-size: 1.4rem; }
-.footer-social { display: flex; gap: 18px; justify-content: center; margin: 16px 0; }
+.footer-social { display: flex; flex-wrap: wrap; gap: 8px 18px; justify-content: center; margin: 16px 0; }
 .footer-social a { color: var(--creme); font-size: 0.95rem; border-bottom: 1px solid transparent; }
 .footer-social a:hover { border-bottom-color: var(--cuivre); }
 .footer-legal { font-size: 0.8rem; color: #b9c6cf; margin-top: 10px; }

@@ -356,11 +356,11 @@
     <!-- ===== Bandeau défilant (marquee) ===== -->
     <div class="marquee" aria-hidden="true">
       <div class="marquee__track">
-        <span>Grillades sur pierre de lave</span><span class="marquee__sep">✦</span>
-        <span>Fruits de mer</span><span class="marquee__sep">✦</span>
-        <span>Pâtes fraîches</span><span class="marquee__sep">✦</span>
-        <span>Cocktails au coucher du soleil</span><span class="marquee__sep">✦</span>
-        <span>Face à la Méditerranée</span><span class="marquee__sep">✦</span>
+        <span data-ui="bandeau.m1">Grillades sur pierre de lave</span><span class="marquee__sep">✦</span>
+        <span data-ui="bandeau.m2">Fruits de mer</span><span class="marquee__sep">✦</span>
+        <span data-ui="bandeau.m3">Pâtes fraîches</span><span class="marquee__sep">✦</span>
+        <span data-ui="bandeau.m4">Cocktails au coucher du soleil</span><span class="marquee__sep">✦</span>
+        <span data-ui="bandeau.m5">Face à la Méditerranée</span><span class="marquee__sep">✦</span>
       </div>
     </div>
 
@@ -368,15 +368,15 @@
     <section class="stats reveal" aria-label="En quelques chiffres">
       <div class="stat">
         <span class="stat-num"><span data-count="9">9</span><span class="stat-suffix">/10</span></span>
-        <span class="stat-label">Note globale</span>
+        <span class="stat-label" data-ui="stats.note">Note globale</span>
       </div>
       <div class="stat">
         <span class="stat-num"><span data-count="226">226</span></span>
-        <span class="stat-label">Avis clients</span>
+        <span class="stat-label" data-ui="stats.avis">Avis clients</span>
       </div>
       <div class="stat">
         <span class="stat-num stat-num--txt">Torrevieja</span>
-        <span class="stat-label">Bord de mer</span>
+        <span class="stat-label" data-ui="stats.mer">Bord de mer</span>
       </div>
     </section>
 
@@ -633,6 +633,6 @@
   } catch (e) { /* idem */ }
 })();
 </script>
-<noscript><p>Brasserie Phoenix — restaurant face à la mer, Av. Desiderio Rodríguez 37, Torrevieja · +34 744 62 29 75. Carte complète : <a href="fr/">Français</a> · <a href="es/">Español</a> · <a href="en/">English</a> · <a href="nl/">Nederlands</a></p></noscript><nav aria-label="Langues" style="text-align:center;font-size:12px;padding:8px"><a href="fr/">FR</a> · <a href="es/">ES</a> · <a href="en/">EN</a> · <a href="nl/">NL</a> — carte complète</nav>
+<noscript><p>Brasserie Phoenix — restaurant face à la mer, Av. Desiderio Rodríguez 37, Torrevieja · +34 744 62 29 75. Carte complète : <a href="fr/">Français</a> · <a href="es/">Español</a> · <a href="en/">English</a> · <a href="nl/">Nederlands</a></p></noscript><nav aria-label="Langues" style="text-align:center;font-size:12px;padding:8px"><a href="fr/">FR</a> · <a href="es/">ES</a> · <a href="en/">EN</a> · <a href="nl/">NL</a> — <span data-ui="footer.carte_complete">carte complète</span></nav>
 </body>
 </html>

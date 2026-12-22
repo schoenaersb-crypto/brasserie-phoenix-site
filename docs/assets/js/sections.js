@@ -68,7 +68,7 @@
       reperes.innerHTML = "";
       (d.reperes || []).forEach(function (r) {
         var li = el("li");
-        li.appendChild(el("span", "repere-valeur", r.valeur));
+        li.appendChild(el("span", "repere-valeur", tr(r.valeur)));
         li.appendChild(el("span", "repere-texte", tr(r.texte)));
         reperes.appendChild(li);
       });

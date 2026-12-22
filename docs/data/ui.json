@@ -78,8 +78,21 @@
     "ferme_jour": { "fr": "La salle est fermée le mercredi. Merci de choisir un autre jour (jeudi à mardi).", "nl": "De zaal is gesloten op woensdag. Kies een andere dag (donderdag tot dinsdag).", "es": "La sala está cerrada los miércoles. Elija otro día (de jueves a martes).", "en": "The dining room is closed on Wednesday. Please choose another day (Thursday to Tuesday)." },
     "message_modele": { "fr": "Bonjour, je souhaite réserver une table pour {personnes} personne(s) le {date} — {service}, à {heure}. Nom : {nom}. Téléphone : {telephone}. Merci !", "nl": "Hallo, ik wil graag een tafel reserveren voor {personnes} persoon/personen op {date} — {service}, om {heure}. Naam: {nom}. Telefoon: {telephone}. Bedankt!", "es": "Hola, deseo reservar una mesa para {personnes} persona(s) el {date} — {service}, a las {heure}. Nombre: {nom}. Teléfono: {telephone}. ¡Gracias!", "en": "Hello, I would like to book a table for {personnes} guest(s) on {date} — {service}, at {heure}. Name: {nom}. Phone: {telephone}. Thank you!" }
   },
+  "bandeau": {
+    "m1": { "fr": "Grillades sur pierre de lave", "nl": "Gegrild op lavasteen", "es": "A la piedra volcánica", "en": "Grilled on lava stone" },
+    "m2": { "fr": "Fruits de mer", "nl": "Zeevruchten", "es": "Marisco", "en": "Seafood" },
+    "m3": { "fr": "Pâtes fraîches", "nl": "Verse pasta", "es": "Pasta fresca", "en": "Fresh pasta" },
+    "m4": { "fr": "Cocktails au coucher du soleil", "nl": "Cocktails bij zonsondergang", "es": "Cócteles al atardecer", "en": "Sunset cocktails" },
+    "m5": { "fr": "Face à la Méditerranée", "nl": "Aan de Middellandse Zee", "es": "Frente al Mediterráneo", "en": "Facing the Mediterranean" }
+  },
+  "stats": {
+    "note": { "fr": "Note globale", "nl": "Totaalscore", "es": "Nota global", "en": "Overall rating" },
+    "avis": { "fr": "Avis clients", "nl": "Klantbeoordelingen", "es": "Opiniones de clientes", "en": "Customer reviews" },
+    "mer": { "fr": "Bord de mer", "nl": "Aan zee", "es": "Frente al mar", "en": "Seafront" }
+  },
   "footer": {
     "droits": { "fr": "Tous droits réservés.", "nl": "Alle rechten voorbehouden.", "es": "Todos los derechos reservados.", "en": "All rights reserved." },
+    "carte_complete": { "fr": "carte complète", "nl": "volledige kaart", "es": "carta completa", "en": "full menu" },
     "suivez": { "fr": "Suivez-nous", "nl": "Volg ons", "es": "Síguenos", "en": "Follow us" }
   }
 }
