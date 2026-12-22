@@ -133,7 +133,7 @@
     for (var i = 0; i < dates.length; i++) {
       var x = dates[i];
       if (x.date !== date) continue;
-      if (!x.services) return "form.ferme_exceptionnel";
+      if (!x.services) return x.motif === "complet" ? "form.complet_jour" : "form.ferme_exceptionnel";
       if (service && x.services.some(function (s) { return service.indexOf(s) === 0; })) {
         return x.motif === "complet" ? "form.complet_soir" : "form.ferme_exceptionnel";
       }
