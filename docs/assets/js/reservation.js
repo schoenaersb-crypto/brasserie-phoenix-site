@@ -125,9 +125,34 @@
     if (liste.indexOf(courant) !== -1) cre.value = courant;
   }
 
+  /* Fermetures exceptionnelles (data/infos.json → fermetures_exceptionnelles.dates).
+     Renvoie la clé du message d'erreur, ou null si la réservation est possible. */
+  function exception(date, service) {
+    var fe = infos && infos.fermetures_exceptionnelles;
+    var dates = (fe && fe.dates) || [];
+    for (var i = 0; i < dates.length; i++) {
+      var x = dates[i];
+      if (x.date !== date) continue;
+      if (!x.services) return "form.ferme_exceptionnel";
+      if (service && x.services.some(function (s) { return service.indexOf(s) === 0; })) {
+        return x.motif === "complet" ? "form.complet_soir" : "form.ferme_exceptionnel";
+      }
+    }
+    return null;
+  }
+
+  function verifierException() {
+    var d = document.getElementById("r-date");
+    var s = document.getElementById("r-service");
+    var cle = d && d.value ? exception(d.value, s ? s.value : "") : null;
+    if (cle) afficherErreur(true, cle);
+    return cle;
+  }
+
   function construireMessage() {
     var v = lireFormulaire();
     if (v.date && estJourFerme(v.date)) { afficherErreur(true, "form.ferme_jour"); return null; }
+    if (verifierException()) return null;
     if (!valide(v)) { afficherErreur(true, "form.requis"); return null; }
     afficherErreur(false);
     var modele = t("form.message_modele");
@@ -189,13 +214,18 @@
         if (estJourFerme(dateInput.value)) afficherErreur(true, "form.ferme_jour");
         else afficherErreur(false);
         remplirServices();
+        if (!estJourFerme(dateInput.value)) verifierException();
       });
     }
 
     // service / créneaux (horaires de cuisine)
     remplirServices();
     var svc = document.getElementById("r-service");
-    if (svc) svc.addEventListener("change", remplirCreneaux);
+    if (svc) svc.addEventListener("change", function () {
+      remplirCreneaux();
+      var d = document.getElementById("r-date");
+      if (d && d.value && !estJourFerme(d.value) && !verifierException()) afficherErreur(false);
+    });
     // reconstruire les libellés traduits au changement de langue
     if (window.Phoenix) window.Phoenix.onLangChange(remplirServices);
 

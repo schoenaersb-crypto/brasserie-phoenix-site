@@ -206,11 +206,17 @@
     var box = document.getElementById("annonces");
     var a = DATA.annonces;
     if (!box) return;
-    if (!a || !a.actif || !a.annonces || !a.annonces.length) { box.hidden = true; return; }
+    // Date du jour (heure locale du visiteur) au format AAAA-MM-JJ, pour les annonces datées 'du' / 'au'.
+    var n = new Date();
+    var auj = n.getFullYear() + "-" + String(n.getMonth() + 1).padStart(2, "0") + "-" + String(n.getDate()).padStart(2, "0");
+    var liste = (a && a.actif && a.annonces ? a.annonces : []).filter(function (an) {
+      return (!an.du || an.du <= auj) && (!an.au || an.au >= auj);
+    });
+    if (!liste.length) { box.hidden = true; return; }
     box.hidden = false;
-    box.className = "annonces ton-" + (a.annonces[0].ton || "info");
+    box.className = "annonces ton-" + (liste[0].ton || "info");
     box.innerHTML = "";
-    a.annonces.forEach(function (an) { box.appendChild(el("p", null, tr(an.texte))); });
+    liste.forEach(function (an) { box.appendChild(el("p", null, tr(an.texte))); });
   }
 
   /* ---------- Infos pratiques ---------- */
@@ -274,7 +280,7 @@
     box.innerHTML = "";
     var libelle = t("footer.suivez");
     if (libelle) { var lab = el("span"); lab.textContent = libelle + " :"; box.appendChild(lab); }
-    var noms = { instagram: "Instagram", facebook: "Facebook", tiktok: "TikTok" };
+    var noms = { instagram: "Instagram", facebook: "Facebook", tiktok: "TikTok", tripadvisor: "Tripadvisor" };
     Object.keys(i.reseaux).forEach(function (k) {
       if (!i.reseaux[k]) return;
       var a = el("a", null, noms[k] || k);

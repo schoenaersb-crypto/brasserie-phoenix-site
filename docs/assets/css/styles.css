@@ -261,7 +261,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 .site-footer { background: var(--marine); color: var(--creme); text-align: center; padding: 40px 20px; }
 .footer-logo { width: 56px; margin: 0 auto 12px; }
 .footer-name { font-family: 'Cormorant Garamond', serif; font-size: 1.4rem; }
-.footer-social { display: flex; gap: 18px; justify-content: center; margin: 16px 0; }
+.footer-social { display: flex; flex-wrap: wrap; gap: 8px 18px; justify-content: center; margin: 16px 0; }
 .footer-social a { color: var(--creme); font-size: 0.95rem; border-bottom: 1px solid transparent; }
 .footer-social a:hover { border-bottom-color: var(--cuivre); }
 .footer-legal { font-size: 0.8rem; color: #b9c6cf; margin-top: 10px; }
@@ -760,3 +760,20 @@ body.has-cursor, body.has-cursor a, body.has-cursor .btn, body.has-cursor .gal-i
 }
 
 
+
+/* ---- Barre de réservation fixe sur téléphone ---- */
+.barre-resa { display: none; }
+@media (max-width: 759px) {
+  .barre-resa {
+    display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 39; /* sous le menu mobile (40-45) */
+    gap: 8px; padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+    background: rgba(22, 54, 74, 0.96); box-shadow: 0 -4px 18px rgba(0, 0, 0, 0.18);
+  }
+  .barre-resa a {
+    flex: 1; text-align: center; padding: 11px 6px; border-radius: var(--rayon);
+    font-weight: 600; font-size: 0.95rem; text-decoration: none;
+    color: var(--creme); border: 1px solid rgba(246, 240, 228, 0.35);
+  }
+  .barre-resa a.barre-resa-main { flex: 1.4; background: var(--cuivre); color: var(--marine); border-color: var(--cuivre); }
+  body { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
+}

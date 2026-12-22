@@ -92,5 +92,32 @@
       }
     ]
   },
-  "avis_google": "https://search.google.com/local/writereview?placeid=ChIJA21-CjwHYw0Rqgw5pr19fQo"
+  "avis_google": "https://search.google.com/local/writereview?placeid=ChIJA21-CjwHYw0Rqgw5pr19fQo",
+  "fermetures_exceptionnelles": {
+    "_commentaire": "Dates sans réservation possible. 'services' absent = journée entière fermée ; ['diner'] = seulement le soir (ex. soirée complète). 'motif' : 'ferme' ou 'complet'. Lu par le formulaire de réservation et par scripts/build_seo.py (horaires exceptionnels Google).",
+    "dates": [
+      {
+        "date": "2026-12-24",
+        "services": [
+          "diner"
+        ],
+        "motif": "complet"
+      },
+      {
+        "date": "2026-12-25",
+        "motif": "ferme"
+      },
+      {
+        "date": "2026-12-31",
+        "services": [
+          "diner"
+        ],
+        "motif": "complet"
+      },
+      {
+        "date": "2027-01-01",
+        "motif": "ferme"
+      }
+    ]
+  }
 }

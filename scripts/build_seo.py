@@ -153,6 +153,11 @@ def jsonld(lg):
         'openingHoursSpecification': [
             {'@type': 'OpeningHoursSpecification', 'dayOfWeek': ['Thursday', 'Friday', 'Saturday', 'Sunday', 'Monday', 'Tuesday'], 'opens': '12:00', 'closes': '15:00'},
             {'@type': 'OpeningHoursSpecification', 'dayOfWeek': ['Thursday', 'Friday', 'Saturday', 'Sunday', 'Monday', 'Tuesday'], 'opens': '18:00', 'closes': '22:00'}],
+        # Fermetures de journée entière (infos.json → fermetures_exceptionnelles) : horaires exceptionnels pour Google.
+        'specialOpeningHoursSpecification': [
+            {'@type': 'OpeningHoursSpecification', 'validFrom': x['date'], 'validThrough': x['date'], 'opens': '00:00', 'closes': '00:00'}
+            for x in infos.get('fermetures_exceptionnelles', {}).get('dates', [])
+            if not x.get('services') and x['date'] >= datetime.date.today().isoformat()],
         'hasMenu': {'@type': 'Menu', 'name': T['carte'][lg], 'inLanguage': lg, 'hasMenuSection': sections},
     }
     faq = {'@context': 'https://schema.org', '@type': 'FAQPage',
@@ -221,6 +226,8 @@ def llms():
            '- Address: Av. Desiderio Rodríguez 37, local 10, 03185 Torrevieja, Alicante, Spain',
            '- Phone / WhatsApp (reservations): +34 744 62 29 75', f'- Email: {infos["email"]}',
            '- Open: Thursday to Tuesday, lunch (kitchen 12:00–15:00) and dinner (kitchen 18:00–22:00); closed Wednesday. Bar 11:00–00:00.',
+           *([f"- Exceptional closures: {', '.join(x['date'] for x in infos.get('fermetures_exceptionnelles', {}).get('dates', []) if not x.get('services') and x['date'] >= datetime.date.today().isoformat())}."]
+             if any(not x.get('services') and x['date'] >= datetime.date.today().isoformat() for x in infos.get('fermetures_exceptionnelles', {}).get('dates', [])) else []),
            '- Tuesday evening: special night with DJ Kavari (full menu).',
            '- Languages of the website: French, Spanish, English, Dutch.', '- Price range: €€ (starters €10–21, mains €18–41, desserts €8–13).', '',
            '## Pages', ''] + [f'- [{lg.upper()}]({BASE}{lg}/): {T["title"][lg]}' for lg in LANGS] + ['', '## Menu (prices in EUR)', '']

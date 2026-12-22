@@ -1,13 +1,21 @@
 {
-  "_commentaire": "Annonces ponctuelles (événement, fermeture, promo). Mettre 'actif': false pour masquer le bandeau. Chaque annonce a un 'ton' : info (cuivre), fete (feu), alerte (marine).",
+  "_commentaire": "Annonces ponctuelles (événement, fermeture, promo). Mettre 'actif': false pour masquer le bandeau. Chaque annonce a un 'ton' : info (cuivre), fete (feu), alerte (marine). Facultatif : 'du' et 'au' (AAAA-MM-JJ) pour afficher l'annonce seulement entre ces dates, bornes incluses : elle disparaît toute seule après 'au'.",
   "actif": true,
   "annonces": [
     {
       "ton": "fete",
+      "au": "2026-12-31",
       "texte": { "fr": "Noël et Nouvel An : nous sommes complets. Merci à tous, à très vite en janvier ! 🎄", "nl": "Kerstmis en Oudejaarsavond: wij zijn volgeboekt. Bedankt allemaal, tot in januari! 🎄", "es": "Navidad y Nochevieja: estamos completos. ¡Gracias a todos, nos vemos en enero! 🎄", "en": "Christmas and New Year's Eve: we are fully booked. Thank you all, see you in January! 🎄" }
     },
     {
+      "ton": "alerte",
+      "au": "2027-01-01",
+      "texte": { "fr": "Fermeture exceptionnelle le 25 décembre et le 1er janvier. Belles fêtes à tous !", "nl": "Uitzonderlijk gesloten op 25 december en 1 januari. Fijne feestdagen!", "es": "Cierre excepcional el 25 de diciembre y el 1 de enero. ¡Felices fiestas!", "en": "Exceptionally closed on 25 December and 1 January. Happy holidays!" }
+    },
+    {
       "ton": "info",
+      "du": "2026-12-17",
+      "au": "2026-12-22",
       "texte": { "fr": "Formule lunch du 17 au 22 décembre (17,90 €) : toast aux champignons · waterzooi de bar ou carbonnade de bœuf à la Chouffe · mousse au fromage frais et au miel de fleur d'oranger, orange brûlée", "nl": "Lunchformule van 17 tot 22 december (17,90 €): toast met champignons · waterzooi van zeebaars of stoofvlees van rund met La Chouffe · mousse van verse kaas en oranjebloesemhoning, gebrande sinaasappel", "es": "Fórmula lunch del 17 al 22 de diciembre (17,90 €): tostada de champiñones · waterzooi de lubina o carbonada flamenca de ternera a la cerveza La Chouffe · mousse de queso fresco y miel de azahar, naranja caramelizada", "en": "Lunch set menu from 17 to 22 December (€17.90): mushrooms on toast · sea bass waterzooi or Flemish beef stew with La Chouffe beer · fresh cheese and orange blossom honey mousse, charred orange" }
     },
     {
