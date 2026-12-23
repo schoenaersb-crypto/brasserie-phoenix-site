@@ -313,6 +313,7 @@ body.no-scroll, body.nav-open { overflow: hidden; }
   display: inline-flex; flex-direction: column; justify-content: center; gap: 5px;
   width: 42px; height: 42px; padding: 9px; margin-left: 4px;
   background: transparent; border: 1px solid var(--cuivre); border-radius: 8px; cursor: pointer;
+  position: relative; z-index: 46; /* reste visible (croix) au-dessus du menu ouvert */
 }
 .nav-toggle-bar { display: block; height: 2px; width: 100%; background: var(--marine); border-radius: 2px; transition: transform 0.25s ease, opacity 0.2s ease; }
 body.nav-open .nav-toggle-bar:nth-child(1) { transform: translateY(7px) rotate(45deg); }
@@ -329,10 +330,13 @@ body.nav-open .nav-toggle-bar:nth-child(3) { transform: translateY(-7px) rotate(
   padding: 76px 24px 24px;
   background: var(--creme);
   box-shadow: 0 12px 30px rgba(22,54,74,0.18);
-  transform: translateY(-110%); transition: transform 0.3s ease;
+  transform: translateY(-110%); transition: transform 0.3s ease, visibility 0s linear 0.3s;
   display: flex;
+  /* Fermé : invisible. Le flou de l'en-tête (backdrop-filter) fait que ce panneau « fixe »
+     se place par rapport à l'en-tête : sans ça, il recouvrait le bandeau d'annonces au-dessus. */
+  visibility: hidden;
 }
-body.nav-open .main-nav { transform: translateY(0); }
+body.nav-open .main-nav { transform: translateY(0); visibility: visible; transition: transform 0.3s ease, visibility 0s; }
 .main-nav a { font-size: 1.1rem; padding: 14px 4px; border-bottom: 1px solid var(--creme-2); }
 .main-nav a::after { display: none; }
 
@@ -485,7 +489,7 @@ img.lazyimg.is-loaded { opacity: 1; }
   .nav-backdrop { display: none !important; }
   .main-nav {
     position: static; inset: auto; flex-direction: row; gap: 20px;
-    padding: 0; background: none; box-shadow: none; transform: none;
+    padding: 0; background: none; box-shadow: none; transform: none; visibility: visible; transition: none;
   }
   .main-nav a { font-size: 0.95rem; padding: 4px 0; border-bottom: 0; }
   .main-nav a::after { display: block; }
