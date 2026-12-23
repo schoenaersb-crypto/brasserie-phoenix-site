@@ -9,15 +9,13 @@
     { "src": "assets/img/galerie/05-brochette-gambas.jpeg", "legende": { "fr": "Brochette de gambas grillées", "nl": "Spies van gegrilde gamba's", "es": "Brocheta de gambas a la parrilla", "en": "Grilled prawn skewer" } },
     { "src": "assets/img/galerie/14-assiette-mer.jpeg", "legende": { "fr": "Assiette de poissons & fruits de mer", "nl": "Bord met vis & zeevruchten", "es": "Plato de pescado y mariscos", "en": "Fish & seafood platter" } },
     { "src": "assets/img/galerie/13-seiche-grillee.jpeg", "legende": { "fr": "Seiche grillée", "nl": "Gegrilde inktvis", "es": "Sepia a la parrilla", "en": "Grilled cuttlefish" } },
-    { "src": "assets/img/galerie/11-saumon.jpg", "legende": { "fr": "Pavé de saumon", "nl": "Zalmmoot", "es": "Lomo de salmón", "en": "Salmon fillet" } },
-    { "src": "assets/img/galerie/07-pates-burrata.jpeg", "legende": { "fr": "Pâtes fraîches à la burrata", "nl": "Verse pasta met burrata", "es": "Pasta fresca con burrata", "en": "Fresh pasta with burrata" } },
+    { "src": "assets/img/galerie/11-saumon.jpg", "legende": { "fr": "Suprême de volaille & purée", "nl": "Kippenfilet & puree", "es": "Suprema de pollo y puré", "en": "Chicken supreme & purée" } },
     { "src": "assets/img/galerie/02-burger-burrata.jpeg", "legende": { "fr": "Burger à la burrata", "nl": "Burger met burrata", "es": "Hamburguesa con burrata", "en": "Burrata burger" } },
     { "src": "assets/img/galerie/03-tartare.jpeg", "legende": { "fr": "Tartare de bœuf", "nl": "Rundertartaar", "es": "Tartar de ternera", "en": "Beef tartare" } },
-    { "src": "assets/img/galerie/06-salade-gambas.jpeg", "legende": { "fr": "Salade de gambas", "nl": "Gambasalade", "es": "Ensalada de gambas", "en": "Prawn salad" } },
-    { "src": "assets/img/galerie/10-burrata-tomates.jpg", "legende": { "fr": "Burrata & tomates", "nl": "Burrata & tomaten", "es": "Burrata y tomates", "en": "Burrata & tomatoes" } },
+    { "src": "assets/img/galerie/06-salade-gambas.jpeg", "legende": { "fr": "Pâtes fraîches à la burrata", "nl": "Verse pasta met burrata", "es": "Pasta fresca con burrata", "en": "Fresh pasta with burrata" } },
     { "src": "assets/img/galerie/15-pain-dips.jpg", "legende": { "fr": "Pain grillé, tapenade & aïoli", "nl": "Geroosterd brood, tapenade & aïoli", "es": "Pan tostado, tapenade y alioli", "en": "Toasted bread, tapenade & aioli" } },
     { "src": "assets/img/galerie/16-planche-charcuterie-fromage.jpg", "legende": { "fr": "Planche charcuterie & fromages", "nl": "Plank charcuterie & kaas", "es": "Tabla de embutidos y quesos", "en": "Charcuterie & cheese board" } },
-    { "src": "assets/img/galerie/12-poulet-puree.jpg", "legende": { "fr": "Suprême de volaille & purée", "nl": "Kippenfilet & puree", "es": "Suprema de pollo y puré", "en": "Chicken supreme & purée" } },
+    { "src": "assets/img/galerie/12-poulet-puree.jpg", "legende": { "fr": "Burrata & tomates", "nl": "Burrata & tomaten", "es": "Burrata y tomates", "en": "Burrata & tomatoes" } },
     { "src": "assets/img/galerie/17-espresso-martini.jpeg", "legende": { "fr": "Espresso martini", "nl": "Espresso martini", "es": "Espresso martini", "en": "Espresso martini" } }
   ]
 }
