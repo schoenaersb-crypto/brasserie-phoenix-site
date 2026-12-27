@@ -484,7 +484,8 @@ img.lazyimg.is-loaded { opacity: 1; }
 .horaire-titre:first-of-type { margin-top: 10px; }
 
 /* ---- Responsive redesign ---- */
-@media (min-width: 760px) {
+/* Le menu en ligne demande 1200 px (9 liens, 4 langues) ; en dessous, le bouton. */
+@media (min-width: 1200px) {
   .nav-toggle { display: none; }
   .nav-backdrop { display: none !important; }
   .main-nav {
@@ -493,7 +494,8 @@ img.lazyimg.is-loaded { opacity: 1; }
   }
   .main-nav a { font-size: 0.95rem; padding: 4px 0; border-bottom: 0; }
   .main-nav a::after { display: block; }
-
+}
+@media (min-width: 760px) {
   .esprit-grid { grid-template-columns: 1fr 1fr; gap: 44px; }
   .esprit-media { aspect-ratio: 4 / 5; max-height: 560px; }
   .signature-grid { grid-template-columns: repeat(3, 1fr); }
@@ -528,7 +530,7 @@ body { font-synthesis: none; }
 
 /* En-tête transparent au sommet (au-dessus du hero) — bureau uniquement,
    pour ne pas gêner la lisibilité du menu déroulant mobile (fond crème). */
-@media (min-width: 760px) {
+@media (min-width: 1200px) {
   .site-header { isolation: isolate; }
   .site-header:not(.is-scrolled) {
     background: transparent;
@@ -791,3 +793,13 @@ body.has-cursor, body.has-cursor a, body.has-cursor .btn, body.has-cursor .gal-i
   font-weight: 600; font-size: 0.95rem; letter-spacing: 0.01em;
 }
 .badge-guru img { width: 28px; height: 28px; border-radius: 50%; background: #fff; }
+
+/* ---- Club Phoenix (espace client) ---- */
+.hero-club { margin-top: 18px; }
+.hero-club a { display: inline-block; padding: 8px 12px; color: var(--creme); font-weight: 400; text-decoration: underline; text-decoration-color: var(--cuivre); text-underline-offset: 6px; }
+.club-pas { list-style: none; counter-reset: pas; display: grid; gap: 22px; max-width: 900px; margin: 0 auto; }
+.club-pas li { counter-increment: pas; text-align: center; font-size: 1.05rem; }
+.club-pas li::before { content: counter(pas); display: block; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 2.4rem; font-weight: 600; line-height: 1; color: var(--cuivre); margin-bottom: 8px; }
+@media (min-width: 760px) { .club-pas { grid-template-columns: repeat(3, 1fr); gap: 34px; } }
+.main-nav a.nav-club { font-weight: 500; }
+@media (max-width: 1199px) { .main-nav a.nav-club { order: -1; color: var(--cuivre); } }
