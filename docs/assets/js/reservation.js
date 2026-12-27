@@ -157,9 +157,44 @@
     if (v.date && estJourFerme(v.date)) { afficherErreur(true, "form.ferme_jour"); return null; }
     if (verifierException()) return null;
     if (!valide(v)) { afficherErreur(true, "form.requis"); return null; }
+    var membre = ligneMembre();
+    if (membre === null) { afficherErreur(true, "form.code_faux"); return null; }
     afficherErreur(false);
     var modele = t("form.message_modele");
-    return remplir(modele, v);
+    return remplir(modele, v) + membre;
+  }
+
+  /* ---- Membre du Club ----
+     L'espace client garde { prenom, code } dans la mémoire du navigateur
+     (même domaine) : un membre connecté est donc reconnu sans rien taper.
+     La ligne « Club Phoenix : CODE » est la même dans toutes les langues,
+     pour que le restaurant et ses outils la retrouvent toujours. */
+  var CODE_CLUB = /^[A-HJ-NP-Z2-9]{6}$/;
+
+  function initMembre() {
+    var coche = document.getElementById("r-membre");
+    var code = document.getElementById("r-code");
+    if (!coche || !code) return;
+    function montrer() { document.getElementById("r-membre-detail").hidden = !coche.checked; }
+    var m = null;
+    try { m = JSON.parse(localStorage.getItem("phx_membre") || "null"); } catch (e) {}
+    if (m && CODE_CLUB.test(m.code)) {
+      coche.checked = true;
+      code.value = m.code;
+      var nom = document.getElementById("r-nom");
+      if (nom && !nom.value) nom.value = String(m.prenom || "").slice(0, 40);
+    }
+    coche.addEventListener("change", montrer);
+    montrer();
+  }
+
+  /* Ligne à ajouter au message ; null si le code tapé est faux. */
+  function ligneMembre() {
+    var coche = document.getElementById("r-membre");
+    if (!coche || !coche.checked) return "";
+    var code = document.getElementById("r-code").value.toUpperCase().replace(/[^A-Z0-9]/g, "");
+    if (!code) return "\nClub Phoenix : oui";
+    return CODE_CLUB.test(code) ? "\nClub Phoenix : " + code : null;
   }
 
   function ouvrirWhatsApp() {
@@ -202,6 +237,8 @@
       if (btnWa) btnWa.addEventListener("click", ouvrirWhatsApp);
       if (btnMail) btnMail.addEventListener("click", ouvrirEmail);
     }
+
+    initMembre();
 
     // pré-remplir la date du jour comme valeur minimale
     var dateInput = document.getElementById("r-date");
