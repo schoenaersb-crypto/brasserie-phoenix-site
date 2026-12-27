@@ -26,6 +26,12 @@
     {
       "ton": "fete",
       "du": "2026-12-30",
+      "au": "2027-01-05",
+      "texte": { "fr": "Reprise des soirées DJ Kavari le mardi 5 janvier ! Carte complète disponible 🎶", "nl": "De DJ Kavari-avonden zijn terug op dinsdag 5 januari! Volledige kaart beschikbaar 🎶", "es": "¡Vuelven las veladas DJ Kavari el martes 5 de enero! Carta completa disponible 🎶", "en": "DJ Kavari nights are back on Tuesday 5 January! Full menu available 🎶" }
+    },
+    {
+      "ton": "fete",
+      "du": "2027-01-06",
       "texte": { "fr": "Tous les mardis soir : soirée spéciale avec DJ Kavari — carte et menus classiques disponibles 🎶", "nl": "Elke dinsdagavond: speciale avond met DJ Kavari — volledige kaart en menu's beschikbaar 🎶", "es": "Todos los martes por la noche: velada especial con DJ Kavari — carta y menús clásicos disponibles 🎶", "en": "Every Tuesday evening: special night with DJ Kavari — full menu and classic dishes available 🎶" }
     }
   ]
