@@ -113,5 +113,11 @@
         "motif": "ferme"
       }
     ]
+  },
+  "mardis_sans_kavari": {
+    "_commentaire": "Mardis sans soirée DJ Kavari (restaurant ouvert normalement) : le formulaire propose un dîner normal (18h–22h).",
+    "dates": [
+      "2026-12-29"
+    ]
   }
 }
