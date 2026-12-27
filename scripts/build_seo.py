@@ -12,6 +12,7 @@ import json, html, os, datetime
 
 ROOT = os.path.join(os.path.dirname(__file__), '..', 'docs')
 BASE = 'https://schoenaersb-crypto.github.io/brasserie-phoenix-site/'
+CLUB = 'https://schoenaersb-crypto.github.io/phoenix-dashboard/espace.html'  # espace client
 LANGS = ['fr', 'es', 'en', 'nl']
 D = lambda f: json.load(open(os.path.join(ROOT, 'data', f), encoding='utf-8'))
 infos, carte, menu, esprit, sig = D('infos.json'), D('carte.json'), D('menu-degustation.json'), D('esprit.json'), D('signature.json')
@@ -37,6 +38,7 @@ T = {
  'book': {'fr': 'Réserver une table', 'es': 'Reservar mesa', 'en': 'Book a table', 'nl': 'Tafel reserveren'},
  'call': {'fr': 'Appeler', 'es': 'Llamar', 'en': 'Call', 'nl': 'Bellen'},
  'full': {'fr': 'Voir le site complet', 'es': 'Ver la web completa', 'en': 'See the full website', 'nl': 'Volledige website'},
+ 'club': {'fr': 'Mon Club', 'es': 'Mi Club', 'en': 'My Club', 'nl': 'Mijn Club'},
  'carte': {'fr': 'La carte', 'es': 'La carta', 'en': 'The menu', 'nl': 'De kaart'},
  'hours': {'fr': 'Horaires', 'es': 'Horario', 'en': 'Opening hours', 'nl': 'Openingstijden'},
  'where': {'fr': 'Adresse et accès', 'es': 'Dirección y acceso', 'en': 'Address & directions', 'nl': 'Adres en route'},
@@ -190,7 +192,7 @@ def page(lg):
     o.append('</head><body><header>')
     o.append(f'<img src="../assets/img/phoenix-logo.png" alt="Logo Brasserie Phoenix"><h1>{e(T["h1"][lg])}</h1>')
     o.append('<nav class="lg">' + ' '.join(f'<a href="../{x}/" hreflang="{x}">{x.upper()}</a>' for x in LANGS) + '</nav>')
-    o.append(f'<div class="cta"><a href="https://wa.me/{infos["telephone_wa"]}">{T["book"][lg]} · WhatsApp</a><a class="sec" href="tel:+34744622975">{T["call"][lg]} +34 744 62 29 75</a><a class="sec" href="../">{T["full"][lg]}</a></div></header><main>')
+    o.append(f'<div class="cta"><a href="https://wa.me/{infos["telephone_wa"]}">{T["book"][lg]} · WhatsApp</a><a class="sec" href="tel:+34744622975">{T["call"][lg]} +34 744 62 29 75</a><a class="sec" href="../">{T["full"][lg]}</a><a class="sec" href="{CLUB}?lang={lg}">{T["club"][lg]}</a></div></header><main>')
     o.append(f'<p>{e(T["intro"][lg])}</p><img class="hero" src="../{e(esprit["image"])}" alt="{e(L(esprit["image_alt"], lg))}" loading="lazy">')
     o.append(f'<h2>{e(L(esprit["titre"], lg))}</h2>' + ''.join(f'<p>{e(L(p, lg))}</p>' for p in esprit['paragraphes']))
     o.append(f'<h2>{T["sign"][lg]}</h2>')

@@ -43,7 +43,7 @@
 
     // repli sur bureau si on élargit la fenêtre
     window.addEventListener("resize", function () {
-      if (window.innerWidth >= 760 && document.body.classList.contains("nav-open")) ouvrir(false);
+      if (window.innerWidth >= 1200 && document.body.classList.contains("nav-open")) ouvrir(false);
     });
   }
 

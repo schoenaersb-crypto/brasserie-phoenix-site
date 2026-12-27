@@ -302,6 +302,8 @@
       <a href="#avis" data-nav="avis">Avis</a>
       <a href="#reserver" data-nav="reserver">Réserver</a>
       <a href="#infos" data-nav="infos">Infos</a>
+      <!-- Espace client : la langue est ajoutée à l'adresse par i18n.js ([data-club]) -->
+      <a href="https://schoenaersb-crypto.github.io/phoenix-dashboard/espace.html" class="nav-club" data-club data-ui="nav.club">Mon Club</a>
     </nav>
 
     <div class="lang-switch" id="lang-switch" role="group" aria-label="Choix de la langue">
@@ -350,6 +352,7 @@
           <a href="#carte" class="btn btn-primary magnetic" data-ui="hero.cta_carte"></a>
           <a href="#reserver" class="btn btn-ghost magnetic" data-ui="hero.cta_reserver"></a>
         </div>
+        <p class="hero-club"><a href="https://schoenaersb-crypto.github.io/phoenix-dashboard/espace.html" data-club data-ui="nav.club">Mon Club</a></p>
       </div>
       <!-- Indicateur de défilement -->
       <a href="#esprit" class="hero-scroll" aria-label="Découvrir">
@@ -447,6 +450,20 @@
       </div>
       <div id="avis-macaron" class="avis-macaron"></div>
       <div id="avis-contenu" class="avis-grid"></div>
+    </section>
+
+    <!-- ===== Club Phoenix (espace client) ===== -->
+    <section id="club" class="section club reveal">
+      <div class="section-head">
+        <h2 data-ui="club.titre">Le Club Phoenix</h2>
+        <p class="section-intro" data-ui="club.intro">Votre carte de membre gratuite, et une promotion pour votre prochaine visite.</p>
+      </div>
+      <ol class="club-pas">
+        <li data-ui="club.pas1">Inscrivez-vous avec votre email.</li>
+        <li data-ui="club.pas2">Montrez votre carte en fin de repas.</li>
+        <li data-ui="club.pas3">Une promotion est tirée : elle est à vous 24 heures après.</li>
+      </ol>
+      <p class="section-cta"><a href="https://schoenaersb-crypto.github.io/phoenix-dashboard/espace.html" class="btn btn-primary" data-club data-ui="club.cta">Entrer dans mon Club</a></p>
     </section>
 
     <!-- ===== Réservation ===== -->

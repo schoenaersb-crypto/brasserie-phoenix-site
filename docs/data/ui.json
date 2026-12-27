@@ -14,7 +14,16 @@
     "galerie": { "fr": "Galerie", "nl": "Galerij", "es": "Galería", "en": "Gallery" },
     "avis": { "fr": "Avis", "nl": "Reviews", "es": "Opiniones", "en": "Reviews" },
     "reserver": { "fr": "Réserver", "nl": "Reserveren", "es": "Reservar", "en": "Book" },
-    "infos": { "fr": "Infos", "nl": "Info", "es": "Info", "en": "Info" }
+    "infos": { "fr": "Infos", "nl": "Info", "es": "Info", "en": "Info" },
+    "club": { "fr": "Mon Club", "nl": "Mijn Club", "es": "Mi Club", "en": "My Club" }
+  },
+  "club": {
+    "titre": { "fr": "Le Club Phoenix", "nl": "Club Phoenix", "es": "El Club Phoenix", "en": "Club Phoenix" },
+    "intro": { "fr": "Votre carte de membre gratuite, et une promotion pour votre prochaine visite.", "nl": "Uw gratis lidkaart, en een aanbieding voor uw volgende bezoek.", "es": "Su tarjeta de socio gratuita y una promoción para su próxima visita.", "en": "Your free member card, and an offer for your next visit." },
+    "pas1": { "fr": "Inscrivez-vous avec votre email.", "nl": "Schrijf u in met uw e-mailadres.", "es": "Regístrese con su correo.", "en": "Sign up with your email." },
+    "pas2": { "fr": "Montrez votre carte en fin de repas.", "nl": "Toon uw kaart aan het einde van de maaltijd.", "es": "Enseñe su tarjeta al final de la comida.", "en": "Show your card at the end of your meal." },
+    "pas3": { "fr": "Une promotion est tirée : elle est à vous 24 heures après.", "nl": "Er wordt een aanbieding geloot: 24 uur later is ze van u.", "es": "Se sortea una promoción: es suya 24 horas después.", "en": "An offer is drawn: it is yours 24 hours later." },
+    "cta": { "fr": "Entrer dans mon Club", "nl": "Naar mijn Club", "es": "Entrar en mi Club", "en": "Open my Club" }
   },
   "a11y": {
     "aller_contenu": { "fr": "Aller au contenu", "nl": "Naar de inhoud", "es": "Ir al contenido", "en": "Skip to content" },

@@ -36,8 +36,13 @@
   /* Traduit un libellé d'interface via son chemin dans ui.json (ex "hero.slogan") */
   function t(path) { return tr(chemin(ui, path)); }
 
-  /* Détermine la langue initiale : stockage > navigateur > défaut */
+  /* Détermine la langue initiale : adresse (?lang=es) > stockage > navigateur > défaut */
   function langueInitiale() {
+    var lien = /[?&]lang=([a-z]{2})/i.exec(location.search);
+    if (lien && LANGUES.indexOf(lien[1].toLowerCase()) !== -1) {
+      try { localStorage.setItem(CLE_STOCKAGE, lien[1].toLowerCase()); } catch (e) {}
+      return lien[1].toLowerCase();
+    }
     var sauvee = null;
     try { sauvee = localStorage.getItem(CLE_STOCKAGE); } catch (e) {}
     if (sauvee && LANGUES.indexOf(sauvee) !== -1) return sauvee;
@@ -53,6 +58,11 @@
     els.forEach(function (el) {
       var val = t(el.getAttribute("data-ui"));
       if (val) el.textContent = val;
+    });
+
+    // liens vers l'espace client : il s'ouvre dans la langue du site
+    document.querySelectorAll("a[data-club]").forEach(function (a) {
+      a.href = a.href.split("?")[0] + "?lang=" + lang;
     });
 
     // état visuel des boutons de langue
