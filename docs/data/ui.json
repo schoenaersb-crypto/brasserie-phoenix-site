@@ -26,6 +26,7 @@
     "image_suivante": { "fr": "Image suivante", "nl": "Volgende afbeelding", "es": "Imagen siguiente", "en": "Next image" }
   },
   "hero": {
+    "badge_guru": { "fr": "Recommandé 2026 · Restaurant Guru", "nl": "Aanbevolen 2026 · Restaurant Guru", "es": "Recomendado 2026 · Restaurant Guru", "en": "Recommended 2026 · Restaurant Guru" },
     "slogan": { "fr": "La générosité du Sud, l'élégance d'une Brasserie.", "nl": "De gastvrijheid van het Zuiden, de elegantie van een brasserie.", "es": "La generosidad del Sur, la elegancia de una brasserie.", "en": "The generosity of the South, the elegance of a Brasserie." },
     "accroche": { "fr": "Grillades sur pierre de lave & à la potence, pâtes fraîches et produits de la mer, face à la Méditerranée.", "nl": "Vlees gegrild op lavasteen of aan het spit, verse pasta en zeevruchten, met uitzicht op de Middellandse Zee.", "es": "Carnes a la parrilla sobre piedra de lava o al espetón, pasta fresca y mariscos, frente al Mediterráneo.", "en": "Grilled meats on lava stone or over an open-fire spit, fresh pasta and seafood, facing the Mediterranean." },
     "lieu": { "fr": "Torrevieja · Bord de mer", "nl": "Torrevieja · Aan zee", "es": "Torrevieja · Frente al mar", "en": "Torrevieja · Seafront" },

@@ -781,3 +781,13 @@ body.has-cursor, body.has-cursor a, body.has-cursor .btn, body.has-cursor .gal-i
   .barre-resa a.barre-resa-main { flex: 1.4; background: var(--cuivre); color: var(--marine); border-color: var(--cuivre); }
   body { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
 }
+
+/* ---- Badge Restaurant Guru (hero) ---- */
+.badge-guru {
+  display: inline-flex; align-items: center; gap: 10px;
+  margin: 6px auto 14px; padding: 7px 16px 7px 8px;
+  background: rgba(255, 253, 249, 0.95); color: var(--marine);
+  border-radius: 999px; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+  font-weight: 600; font-size: 0.95rem; letter-spacing: 0.01em;
+}
+.badge-guru img { width: 28px; height: 28px; border-radius: 50%; background: #fff; }

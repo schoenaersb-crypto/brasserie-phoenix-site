@@ -149,6 +149,7 @@ def jsonld(lg):
         'potentialAction': {'@type': 'ReserveAction', 'target': {'@type': 'EntryPoint', 'urlTemplate': 'https://wa.me/' + str(infos['telephone_wa'])},
                             'result': {'@type': 'FoodEstablishmentReservation', 'name': T['book'][lg]}},
         'amenityFeature': [{'@type': 'LocationFeatureSpecification', 'name': n, 'value': True} for n in ('Sea view', 'Terrace', 'Glass-walled terrace')],
+        'award': 'Restaurant Guru — Recommended 2026',
         'sameAs': list(infos['reseaux'].values()) + [infos['maps']],
         'openingHoursSpecification': [
             {'@type': 'OpeningHoursSpecification', 'dayOfWeek': ['Thursday', 'Friday', 'Saturday', 'Sunday', 'Monday', 'Tuesday'], 'opens': '12:00', 'closes': '15:00'},
