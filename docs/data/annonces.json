@@ -19,7 +19,13 @@
       "texte": { "fr": "Formule lunch du 17 au 22 décembre (17,90 €) : toast aux champignons · waterzooi de bar ou carbonnade de bœuf à la Chouffe · mousse au fromage frais et au miel de fleur d'oranger, orange brûlée", "nl": "Lunchformule van 17 tot 22 december (17,90 €): toast met champignons · waterzooi van zeebaars of stoofvlees van rund met La Chouffe · mousse van verse kaas en oranjebloesemhoning, gebrande sinaasappel", "es": "Fórmula lunch del 17 al 22 de diciembre (17,90 €): tostada de champiñones · waterzooi de lubina o carbonada flamenca de ternera a la cerveza La Chouffe · mousse de queso fresco y miel de azahar, naranja caramelizada", "en": "Lunch set menu from 17 to 22 December (€17.90): mushrooms on toast · sea bass waterzooi or Flemish beef stew with La Chouffe beer · fresh cheese and orange blossom honey mousse, charred orange" }
     },
     {
+      "ton": "info",
+      "au": "2026-12-29",
+      "texte": { "fr": "Mardi 29 décembre : pas de soirée DJ Kavari, mais nous sommes ouverts midi et soir !", "nl": "Dinsdag 29 december: geen DJ Kavari-avond, maar we zijn open, 's middags en 's avonds!", "es": "Martes 29 de diciembre: sin velada DJ Kavari, ¡pero abrimos a mediodía y por la noche!", "en": "Tuesday 29 December: no DJ Kavari night, but we are open for lunch and dinner!" }
+    },
+    {
       "ton": "fete",
+      "du": "2026-12-30",
       "texte": { "fr": "Tous les mardis soir : soirée spéciale avec DJ Kavari — carte et menus classiques disponibles 🎶", "nl": "Elke dinsdagavond: speciale avond met DJ Kavari — volledige kaart en menu's beschikbaar 🎶", "es": "Todos los martes por la noche: velada especial con DJ Kavari — carta y menús clásicos disponibles 🎶", "en": "Every Tuesday evening: special night with DJ Kavari — full menu and classic dishes available 🎶" }
     }
   ]

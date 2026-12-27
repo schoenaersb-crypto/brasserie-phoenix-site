@@ -95,6 +95,9 @@
     var courant = sel.value;
     var dateInput = document.getElementById("r-date");
     var estMardi = dateInput && dateInput.value && jourSemaine(dateInput.value) === 2;
+    // Mardi sans DJ Kavari (infos.json → mardis_sans_kavari) : dîner normal.
+    var sansKavari = (infos && infos.mardis_sans_kavari && infos.mardis_sans_kavari.dates) || [];
+    if (estMardi && sansKavari.indexOf(dateInput.value) !== -1) estMardi = false;
     sel.innerHTML = "";
     var options = estMardi
       ? [["dejeuner", "form.service_dejeuner"], ["diner_mardi", "form.service_diner_mardi"]]
