@@ -504,6 +504,16 @@
           <input type="tel" id="r-tel" name="telephone" autocomplete="tel" />
         </div>
 
+        <!-- Membre du Club : rempli tout seul si le client est connecté à son espace (reservation.js) -->
+        <div class="field champ-membre">
+          <label class="membre-case"><input type="checkbox" id="r-membre" /> <span data-ui="form.membre">Je suis membre du Club Phoenix</span></label>
+          <div id="r-membre-detail" hidden>
+            <label for="r-code" data-ui="form.code_club">Votre code Club (6 caractères)</label>
+            <input type="text" id="r-code" maxlength="6" autocomplete="off" autocapitalize="characters" spellcheck="false" />
+            <span class="field-note"><a href="https://schoenaersb-crypto.github.io/phoenix-dashboard/espace.html" data-club data-ui="form.code_oublie">Retrouver mon code</a></span>
+          </div>
+        </div>
+
         <p id="form-erreur" class="form-erreur" role="alert" hidden></p>
 
         <!-- Boutons de réservation : cible branchée sur WhatsApp / email (voir reservation.js). -->
