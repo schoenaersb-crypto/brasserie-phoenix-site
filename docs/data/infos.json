@@ -13,84 +13,61 @@
     "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g187527-d33022859-Reviews-Brasserie_Phoenix-Torrevieja_Costa_Blanca_Province_of_Alicante_Valencian_Communi.html"
   },
   "horaires": {
-    "note": {
-      "fr": "Salle : jeudi à mardi, midi et soir (soirée spéciale DJ Kavari le mardi)",
-      "nl": "Zaal: donderdag t/m dinsdag, 's middags en 's avonds (speciale avond met DJ Kavari op dinsdag)",
-      "es": "Sala: de jueves a martes, mediodía y noche (velada especial con DJ Kavari los martes)",
-      "en": "Dining room: Thursday to Tuesday, lunch and dinner (special DJ Kavari night on Tuesdays)"
-    },
-    "blocs": [
-      {
-        "titre": {
-          "fr": "Brasserie (bar & salle)",
-          "nl": "Brasserie (bar & zaal)",
-          "es": "Brasserie (bar y sala)",
-          "en": "Brasserie (bar & dining room)"
-        },
-        "lignes": [
-          {
-            "jours": {
-              "fr": "Jeudi – Lundi",
-              "nl": "Donderdag – Maandag",
-              "es": "Jueves – Lunes",
-              "en": "Thursday – Monday"
-            },
-            "heures": "11:00 – 00:00"
-          },
-          {
-            "jours": {
-              "fr": "Mardi · midi et soir (DJ Kavari le soir)",
-              "nl": "Dinsdag · middag en avond (DJ Kavari 's avonds)",
-              "es": "Martes · mediodía y noche (DJ Kavari por la noche)",
-              "en": "Tuesday · lunch and dinner (DJ Kavari in the evening)"
-            },
-            "heures": "11:00 – 00:00"
-          },
-          {
-            "jours": {
-              "fr": "Mercredi",
-              "nl": "Woensdag",
-              "es": "Miércoles",
-              "en": "Wednesday"
-            },
-            "heures": {
-              "fr": "Fermé",
-              "nl": "Gesloten",
-              "es": "Cerrado",
-              "en": "Closed"
-            }
-          }
-        ]
+      "note": {
+          "fr": "Salle : jeudi à mardi, midi et soir (soirée spéciale DJ Kavari le mardi)",
+          "nl": "Zaal: donderdag t/m dinsdag, 's middags en 's avonds (speciale avond met DJ Kavari op dinsdag)",
+          "es": "Sala: de jueves a martes, mediodía y noche (velada especial con DJ Kavari los martes)",
+          "en": "Dining room: Thursday to Tuesday, lunch and dinner (special DJ Kavari night on Tuesdays)"
       },
-      {
-        "titre": {
-          "fr": "Cuisine (service des plats)",
-          "nl": "Keuken (gerechten)",
-          "es": "Cocina (servicio de platos)",
-          "en": "Kitchen (food service)"
-        },
-        "lignes": [
+      "blocs": [
           {
-            "jours": {
-              "fr": "Déjeuner",
-              "nl": "Lunch",
-              "es": "Almuerzo",
-              "en": "Lunch"
-            },
-            "heures": "12:00 – 15:00"
-          },
-          {
-            "jours": {
-              "fr": "Dîner",
-              "nl": "Diner",
-              "es": "Cena",
-              "en": "Dinner"
-            },
-            "heures": "18:00 – 22:00"
+              "titre": {
+                  "fr": "Restaurant",
+                  "nl": "Restaurant",
+                  "es": "Restaurante",
+                  "en": "Restaurant"
+              },
+              "lignes": [
+                  {
+                      "jours": {
+                          "fr": "Jeudi – Mardi · midi",
+                          "nl": "Donderdag – Dinsdag · middag",
+                          "es": "Jueves – Martes · mediodía",
+                          "en": "Thursday – Tuesday · lunch"
+                      },
+                      "heures": {
+                          "fr": "12:15 – 15:00 (cuisine jusqu'à 14:30)",
+                          "nl": "12:15 – 15:00 (keuken tot 14:30)",
+                          "es": "12:15 – 15:00 (cocina hasta las 14:30)",
+                          "en": "12:15 – 15:00 (kitchen until 14:30)"
+                      }
+                  },
+                  {
+                      "jours": {
+                          "fr": "Jeudi – Mardi · soir (DJ Kavari le mardi)",
+                          "nl": "Donderdag – Dinsdag · avond (DJ Kavari op dinsdag)",
+                          "es": "Jueves – Martes · noche (DJ Kavari los martes)",
+                          "en": "Thursday – Tuesday · dinner (DJ Kavari on Tuesdays)"
+                      },
+                      "heures": "18:00 – 21:30"
+                  },
+                  {
+                      "jours": {
+                          "fr": "Mercredi",
+                          "nl": "Woensdag",
+                          "es": "Miércoles",
+                          "en": "Wednesday"
+                      },
+                      "heures": {
+                          "fr": "Fermé",
+                          "nl": "Gesloten",
+                          "es": "Cerrado",
+                          "en": "Closed"
+                      }
+                  }
+              ]
           }
-        ]
-      }
-    ]
+      ]
   },
   "avis_google": "https://search.google.com/local/writereview?placeid=ChIJA21-CjwHYw0Rqgw5pr19fQo",
   "fermetures_exceptionnelles": {
