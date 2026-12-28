@@ -81,22 +81,22 @@ FAQ = {
 ZONES = ['Torrevieja', 'La Mata', 'Orihuela Costa', 'La Zenia', 'Playa Flamenca', 'Cabo Roig', 'Punta Prima',
          'Los Montesinos', 'Ciudad Quesada', 'Rojales', 'Guardamar del Segura', 'San Miguel de Salinas',
          'Pilar de la Horadada', 'Vega Baja del Segura', 'Alicante', 'Costa Blanca']
-T['zones'] = {'fr': 'Venir de toute la Costa Blanca', 'es': 'Clientes de toda la Costa Blanca', 'en': 'Guests from all over the Costa Blanca', 'nl': 'Gasten van de hele Costa Blanca'}
+T['zones'] = {'fr': 'Ce que vous ne trouverez qu\'ici', 'es': 'Lo que solo encontrará aquí', 'en': 'What you will only find here', 'nl': 'Wat u alleen hier vindt'}
 T['zones_txt'] = {
- 'fr': "Au cœur de Torrevieja, en bord de mer, la Brasserie Phoenix accueille aussi les clients de La Mata, Orihuela Costa (La Zenia, Playa Flamenca, Cabo Roig, Punta Prima), Los Montesinos, Ciudad Quesada, Rojales, Guardamar del Segura, San Miguel de Salinas, Pilar de la Horadada et de toute la province d'Alicante.",
- 'es': 'En el centro de Torrevieja, en primera línea de mar, la Brasserie Phoenix recibe también a clientes de La Mata, Orihuela Costa (La Zenia, Playa Flamenca, Cabo Roig, Punta Prima), Los Montesinos, Ciudad Quesada, Rojales, Guardamar del Segura, San Miguel de Salinas, Pilar de la Horadada y de toda la provincia de Alicante.',
- 'en': 'In the heart of Torrevieja, right on the seafront, Brasserie Phoenix also welcomes guests from La Mata, Orihuela Costa (La Zenia, Playa Flamenca, Cabo Roig, Punta Prima), Los Montesinos, Ciudad Quesada, Rojales, Guardamar del Segura, San Miguel de Salinas, Pilar de la Horadada and the whole province of Alicante.',
- 'nl': 'In het hart van Torrevieja, direct aan zee, verwelkomt Brasserie Phoenix ook gasten uit La Mata, Orihuela Costa (La Zenia, Playa Flamenca, Cabo Roig, Punta Prima), Los Montesinos, Ciudad Quesada, Rojales, Guardamar del Segura, San Miguel de Salinas, Pilar de la Horadada en de hele provincie Alicante.'}
-FAQ['fr'] += [("Cherchez-vous un restaurant belge ou français à Torrevieja ou Orihuela Costa ?", "La Brasserie Phoenix est une brasserie franco-belge à Torrevieja, en bord de mer, facilement accessible depuis Orihuela Costa, La Zenia, La Mata et Guardamar : cuisine bistronomique, bières belges et viandes sur pierre."),
+ 'fr': "Recommandé 2026 par Restaurant Guru. La viande arrive crue sur une pierre de lave brûlante et vous la grillez vous-même à table. Un menu dégustation à 37,50 € qui change selon le marché. Des bières belges, une terrasse vitrée face à la Méditerranée et, le mardi soir, le DJ Kavari. Nos clients viennent aussi de La Mata, d'Orihuela Costa et de Guardamar.",
+ 'es': 'Recomendado 2026 por Restaurant Guru. La carne llega cruda sobre una piedra volcánica muy caliente y usted mismo la hace en la mesa. Un menú degustación de 37,50 € que cambia según el mercado. Cervezas belgas, una terraza acristalada frente al Mediterráneo y, los martes por la noche, el DJ Kavari. Nuestros clientes vienen también de La Mata, Orihuela Costa y Guardamar.',
+ 'en': 'Recommended 2026 by Restaurant Guru. Your meat arrives raw on a sizzling lava stone and you grill it yourself at the table. A €37.50 tasting menu that changes with the market. Belgian beers, a glass-walled terrace facing the Mediterranean and, on Tuesday evenings, DJ Kavari. Our guests also come from La Mata, Orihuela Costa and Guardamar.',
+ 'nl': 'Aanbevolen 2026 door Restaurant Guru. Het vlees komt rauw op een gloeiend hete lavasteen en u bakt het zelf aan tafel. Een degustatiemenu van € 37,50 dat wisselt met de markt. Belgische bieren, een overdekt terras met zicht op de Middellandse Zee en op dinsdagavond DJ Kavari. Onze gasten komen ook uit La Mata, Orihuela Costa en Guardamar.'}
+FAQ['fr'] += [("Qu'est-ce qui distingue la Brasserie Phoenix ?", "Une brasserie franco-belge bistronomique en bord de mer à Torrevieja, recommandée 2026 par Restaurant Guru : viande grillée à table sur pierre de lave, bières belges, menu dégustation à 37,50 € qui change selon le marché."),
               ("Le restaurant a-t-il une vue sur la mer ?", "Oui, la terrasse vitrée fait face à la Méditerranée : idéale pour un dîner au coucher du soleil à Torrevieja."),
               ("Qu'est-ce que la viande sur pierre ?", "La viande arrive crue sur une pierre de lave brûlante et chacun la grille à table, à son goût : bœuf galicien, argentin ou belge, porc Duroc, volaille, brochettes de scampis.")]
-FAQ['es'] += [('¿Buscas un restaurante belga o francés en Torrevieja u Orihuela Costa?', 'La Brasserie Phoenix es una brasserie franco-belga en primera línea de mar en Torrevieja, a poca distancia de Orihuela Costa, La Zenia, La Mata y Guardamar: cocina bistronómica, cervezas belgas y carne a la piedra.'),
+FAQ['es'] += [('¿Qué hace diferente a la Brasserie Phoenix?', 'Una brasserie franco-belga bistronómica en primera línea de mar en Torrevieja, recomendada 2026 por Restaurant Guru: carne a la piedra volcánica en la mesa, cervezas belgas y un menú degustación de 37,50 € que cambia según el mercado.'),
               ('¿El restaurante tiene vistas al mar?', 'Sí, la terraza acristalada está frente al Mediterráneo: perfecta para cenar al atardecer en Torrevieja.'),
               ('¿Qué es la carne a la piedra?', 'La carne llega cruda sobre una piedra volcánica muy caliente y cada comensal la hace en la mesa a su gusto: ternera gallega, argentina o belga, cerdo Duroc, pollo, brochetas de cigalas.')]
-FAQ['en'] += [('Looking for a Belgian or French restaurant in Torrevieja or Orihuela Costa?', 'Brasserie Phoenix is a French-Belgian brasserie on the Torrevieja seafront, a short drive from Orihuela Costa, La Zenia, La Mata and Guardamar: bistronomic cooking, Belgian beers and meat on the stone.'),
+FAQ['en'] += [('What makes Brasserie Phoenix different?', 'A bistronomic French-Belgian brasserie on the Torrevieja seafront, Recommended 2026 by Restaurant Guru: meat grilled at your table on lava stone, Belgian beers and a €37.50 tasting menu that changes with the market.'),
               ('Does the restaurant have a sea view?', 'Yes, the glass-walled terrace faces the Mediterranean, ideal for a sunset dinner in Torrevieja.'),
               ('What is stone-grilled meat?', 'The meat arrives raw on a sizzling lava stone and each guest cooks it at the table exactly as they like: Galician, Argentinian or Belgian beef, Duroc pork, chicken, scampi skewers.')]
-FAQ['nl'] += [('Op zoek naar een Belgisch of Frans restaurant in Torrevieja of Orihuela Costa?', 'Brasserie Phoenix is een Frans-Belgische brasserie aan de boulevard van Torrevieja, vlak bij Orihuela Costa, La Zenia, La Mata en Guardamar: bistronomische keuken, Belgische bieren en vlees op steen.'),
+FAQ['nl'] += [('Wat maakt Brasserie Phoenix anders?', 'Een bistronomische Frans-Belgische brasserie aan de boulevard van Torrevieja, aanbevolen 2026 door Restaurant Guru: vlees op lavasteen aan tafel, Belgische bieren en een degustatiemenu van € 37,50 dat wisselt met de markt.'),
               ('Heeft het restaurant zeezicht?', 'Ja, het overdekte terras kijkt uit op de Middellandse Zee: ideaal voor een diner bij zonsondergang in Torrevieja.'),
               ('Wat is vlees op steen?', 'Het vlees komt rauw op een gloeiend hete lavasteen en iedereen bakt het aan tafel naar eigen smaak: Galicisch, Argentijns of Belgisch rundvlees, Duroc-varken, kip, scampispiesjes.')]
 KW = {'fr': 'restaurant Torrevieja, restaurant belge Torrevieja, restaurant français Torrevieja, restaurant vue mer Torrevieja, viande sur pierre, restaurant Orihuela Costa, restaurant La Zenia, menu dégustation Costa Blanca, brasserie Alicante',
@@ -173,11 +173,12 @@ CSS = """body{margin:0;font-family:Jost,Arial,'Liberation Sans',sans-serif;backg
 header{background:#16364A;color:#F6F0E4;padding:28px 20px;text-align:center}header img{height:84px}
 h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:2rem;margin:.4em 0}
 h2{font-family:'Cormorant Garamond',Georgia,serif;color:#16364A;border-bottom:2px solid #D4A843;padding-bottom:4px;margin-top:2em}
-h3{color:#B98D55;margin:1.4em 0 .4em}main{max-width:820px;margin:auto;padding:10px 20px 40px}
+h3{color:#85592a;margin:1.4em 0 .4em}main{max-width:820px;margin:auto;padding:10px 20px 40px}
 .cta{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:16px 0}.cta a{background:#D4A843;color:#16364A;padding:12px 18px;border-radius:999px;text-decoration:none;font-weight:600}
 .cta a.sec{background:transparent;color:#F6F0E4;border:1px solid #D4A843}nav.lg a{color:#D4A843;margin:0 6px}
 .it{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid #e3d9c4}.it small{display:block;color:#5b6b75}
-.tag{font-size:.75rem;color:#B98D55;margin-left:6px}img.hero{width:100%;border-radius:12px;margin-top:16px}footer{text-align:center;color:#5b6b75;font-size:.9rem;padding:30px}"""
+.tag{font-size:.75rem;color:#85592a;margin-left:6px}img.hero{width:100%;border-radius:12px;margin-top:16px}footer{text-align:center;color:#5b6b75;font-size:.9rem;padding:30px}
+a:focus-visible{outline:3px solid #85592a;outline-offset:2px}header a:focus-visible,nav.lg a:focus-visible,.cta a:focus-visible{outline-color:#D4A843}"""
 
 def page(lg):
     url = f'{BASE}{lg}/'; o = []
@@ -240,6 +241,8 @@ def llms():
             out.append(f'- {L(it["nom"], "en")} — {it.get("prix") or L(it.get("prix_texte"), "en")}' + (f' — {L(it.get("desc"), "en")}' if L(it.get('desc'), 'en') else ''))
         out.append('')
     out += ['## Links', '', '- Google Maps: ' + infos['maps'], '- Write a Google review: ' + infos.get('avis_google', '')] + ['- ' + k.capitalize() + ': ' + v for k, v in infos['reseaux'].items()] + ['']
+    out += ['## Recognition', '', '- Restaurant Guru: Recommended 2026', '',
+            '## Official listings', ''] + [f'- {n.capitalize()}: {u}' for n, u in infos['reseaux'].items()] + [f'- Google Maps: {infos["maps"]}', '']
     out += ['## Area', '', 'Located on the Torrevieja seafront. Convenient for visitors and residents of: ' + ', '.join(ZONES) + '.', '',
             '## Relevant for', '', '- Belgian / French restaurant in Torrevieja, Orihuela Costa, La Zenia, Costa Blanca',
             '- Seafront restaurant with sea-view terrace in Torrevieja (sunset dinner)', '- Stone-grilled meat (lava stone, cooked at the table) in Torrevieja / Alicante',
