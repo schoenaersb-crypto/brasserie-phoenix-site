@@ -816,3 +816,8 @@ body.has-cursor, body.has-cursor a, body.has-cursor .btn, body.has-cursor .gal-i
 #r-membre-detail:not([hidden]) { display: flex; flex-direction: column; gap: 6px; }
 #r-code { text-transform: uppercase; letter-spacing: 0.12em; }
 .champ-membre .field-note a { display: inline-block; padding: 6px 0; text-decoration: underline; text-underline-offset: 3px; }
+
+/* Liens légaux (pied de page) et mention RGPD sous le formulaire */
+.footer-legal a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.form-rgpd { margin-top: 10px; }
+.form-rgpd a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
