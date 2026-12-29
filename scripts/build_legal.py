@@ -15,8 +15,8 @@ MAJ = '29/12/2026'
 A_COMPLETER = {
     'nif': 'B70762422',            # NIF de Brasserie Phoenix S.L. (B-xxxxxxxx)
     'registre': None,       # Registro Mercantil de Alicante : tomo, folio, hoja
-    'conservation_resa': {'fr': '2 ans', 'es': '2 años', 'en': '2 years', 'nl': '2 jaar'},   # ex. « 1 an » : durée de conservation des demandes de réservation
-    'conservation_club': {'fr': "tant que vous êtes membre, puis 2 ans", 'es': 'mientras sea socio y 2 años más', 'en': 'while you are a member, then 2 years', 'nl': 'zolang u lid bent, daarna 2 jaar'},   # ex. « jusqu'à la désinscription, puis 1 an »
+    'conservation_resa': {'fr': "1 an après votre dernière réservation ou visite", 'es': '1 año desde su última reserva o visita', 'en': '1 year after your last booking or visit', 'nl': '1 jaar na uw laatste reservering of bezoek'},
+    'conservation_club': {'fr': "tant que vous venez nous voir ; effacées après 1 an sans visite", 'es': 'mientras siga visitándonos; se borran tras 1 año sin visitas', 'en': 'as long as you keep visiting; deleted after 1 year without a visit', 'nl': 'zolang u ons bezoekt; gewist na 1 jaar zonder bezoek'},
     'acompte': None,        # règle de l'acompte (montant, quand, annulation, remboursement)
 }
 
