@@ -48,17 +48,9 @@
   <!-- Préchargement de l'image du hero (visible immédiatement) -->
   <link rel="preload" as="image" href="assets/img/hero/hero-facade-coucher-soleil.jpg" fetchpriority="high" />
 
-  <!-- Polices de la charte : Cormorant Garamond (titres) + Jost (texte).
-       Chargées SANS bloquer le rendu (media=print puis bascule onload) :
-       la page s'affiche tout de suite même si Google Fonts est lent. -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500;600&display=swap"
-        media="print" onload="this.media='all'" />
-  <noscript>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500;600&display=swap" />
-  </noscript>
+  <!-- Polices de la charte : Cormorant Garamond (titres) + Jost (texte),
+       hébergées sur le site : aucune requête vers Google (RGPD). -->
+  <link rel="stylesheet" href="assets/css/fonts.css" />
 
   <link rel="stylesheet" href="assets/css/styles.css" />
 
@@ -521,6 +513,7 @@
           <button type="button" id="btn-wa" class="btn btn-primary" data-ui="form.envoyer_wa"></button>
           <button type="button" id="btn-email" class="btn btn-ghost" data-ui="form.envoyer_email"></button>
         </div>
+        <p class="field-note form-rgpd"><span data-ui="form.rgpd"></span> <a href="legal.html" data-ui="form.rgpd_lien"></a></p>
       </form>
     </section>
 
@@ -540,6 +533,7 @@
     <p class="footer-name">Brasserie Phoenix · Torrevieja</p>
     <div class="footer-social" id="footer-social"></div>
     <p class="footer-legal">© <span id="year"></span> Brasserie Phoenix S.L. — <span data-ui="footer.droits"></span></p>
+    <p class="footer-legal"><a href="legal.html" data-ui="footer.legal">Mentions légales, confidentialité et cookies</a></p>
   </footer>
 
   <!-- ===== Barre de réservation fixe (téléphone uniquement) ===== -->
@@ -579,9 +573,9 @@
    d'appareil, la largeur de l'écran, et le temps passé.
 
    Ce qu'il n'envoie pas : rien qui permette de reconnaître quelqu'un
-   d'une visite à l'autre. L'identifiant de session vit dans le
-   sessionStorage et meurt à la fermeture de l'onglet. Pas de cookie,
-   pas d'adresse IP — le serveur ne la reçoit pas.
+   d'une visite à l'autre. L'identifiant vit en mémoire et meurt avec
+   la page : rien n'est écrit sur l'appareil. Pas de cookie, pas
+   d'adresse IP — le serveur ne la reçoit pas.
 
    C'est ce qui permet de se passer de bandeau de consentement.
 
@@ -610,18 +604,9 @@
   }
 
   try {
-    var sid;
-    try {
-      sid = sessionStorage.getItem('phx_s');
-      if (!sid) {
-        sid = Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4);
-        sessionStorage.setItem('phx_s', sid);
-      }
-    } catch (e) {
-      /* Navigation privée : on compte quand même la vue, sans pouvoir
-         la rattacher aux autres pages de la même visite. */
-      sid = '';
-    }
+    /* Identifiant tiré au hasard à chaque chargement, gardé en mémoire
+       seulement : rien n'est écrit sur l'appareil du visiteur (LSSI 22.2). */
+    var sid = Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4);
 
     var l = Math.max(screen.width || 0, window.innerWidth || 0);
     var appareil = l < 700 ? 'mobile' : (l < 1100 ? 'tablette' : 'ordinateur');

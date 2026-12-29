@@ -81,6 +81,7 @@ FAQ = {
 ZONES = ['Torrevieja', 'La Mata', 'Orihuela Costa', 'La Zenia', 'Playa Flamenca', 'Cabo Roig', 'Punta Prima',
          'Los Montesinos', 'Ciudad Quesada', 'Rojales', 'Guardamar del Segura', 'San Miguel de Salinas',
          'Pilar de la Horadada', 'Vega Baja del Segura', 'Alicante', 'Costa Blanca']
+T['legal'] = {'fr': 'Mentions légales', 'es': 'Aviso legal', 'en': 'Legal notice', 'nl': 'Juridische informatie'}
 T['zones'] = {'fr': 'Ce que vous ne trouverez qu\'ici', 'es': 'Lo que solo encontrará aquí', 'en': 'What you will only find here', 'nl': 'Wat u alleen hier vindt'}
 T['zones_txt'] = {
  'fr': "Recommandé 2026 par Restaurant Guru. La viande arrive crue sur une pierre de lave brûlante et vous la grillez vous-même à table. Un menu dégustation à 37,50 € qui change selon le marché. Des bières belges, une terrasse vitrée face à la Méditerranée et, le mardi soir, le DJ Kavari. Nos clients viennent aussi de La Mata, d'Orihuela Costa et de Guardamar.",
@@ -221,7 +222,7 @@ def page(lg):
     o.append(f'<h2>{T["where"][lg]}</h2><p>Brasserie Phoenix<br>{e(infos["adresse"])}<br>+34 744 62 29 75 · {e(infos["email"])}</p><p><a href="{e(infos["maps"])}">{T["map"][lg]}</a></p>')
     o.append(f'<h2>{T["zones"][lg]}</h2><p>{e(T["zones_txt"][lg])}</p>')
     o.append(f'<h2>{T["faq"][lg]}</h2>' + ''.join(f'<h3>{e(q)}</h3><p>{e(a)}</p>' for q, a in FAQ[lg]))
-    o.append(f'</main><footer>© Brasserie Phoenix S.L. · Torrevieja · ' + ' · '.join(f'<a href="{e(u)}">{k.capitalize()}</a>' for k, u in infos['reseaux'].items()) + '</footer></body></html>')
+    o.append(f'</main><footer>© Brasserie Phoenix S.L. · Torrevieja · ' + ' · '.join(f'<a href="{e(u)}">{k.capitalize()}</a>' for k, u in infos['reseaux'].items()) + f' · <a href="../legal.html?lang={lg}">{T["legal"][lg]}</a></footer></body></html>')
     return ''.join(o)
 
 def llms():

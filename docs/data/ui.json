@@ -69,6 +69,8 @@
     "whatsapp": { "fr": "WhatsApp", "nl": "WhatsApp", "es": "WhatsApp", "en": "WhatsApp" }
   },
   "form": {
+    "rgpd": { "fr": "Vos données servent uniquement à votre réservation.", "nl": "Uw gegevens dienen alleen voor uw reservering.", "es": "Sus datos solo se usan para su reserva.", "en": "Your details are used only for your booking." },
+    "rgpd_lien": { "fr": "En savoir plus", "nl": "Meer weten", "es": "Más información", "en": "Learn more" },
     "date": { "fr": "Date", "nl": "Datum", "es": "Fecha", "en": "Date" },
     "heure": { "fr": "Heure", "nl": "Uur", "es": "Hora", "en": "Time" },
     "service": { "fr": "Service", "nl": "Service", "es": "Servicio", "en": "Service" },
@@ -108,6 +110,7 @@
   "footer": {
     "droits": { "fr": "Tous droits réservés.", "nl": "Alle rechten voorbehouden.", "es": "Todos los derechos reservados.", "en": "All rights reserved." },
     "carte_complete": { "fr": "carte complète", "nl": "volledige kaart", "es": "carta completa", "en": "full menu" },
-    "suivez": { "fr": "Suivez-nous", "nl": "Volg ons", "es": "Síguenos", "en": "Follow us" }
+    "suivez": { "fr": "Suivez-nous", "nl": "Volg ons", "es": "Síguenos", "en": "Follow us" },
+    "legal": { "fr": "Mentions légales, confidentialité et cookies", "nl": "Juridische informatie, privacy en cookies", "es": "Aviso legal, privacidad y cookies", "en": "Legal notice, privacy and cookies" }
   }
 }
