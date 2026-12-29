@@ -29,18 +29,18 @@
      HORAIRES DE CUISINE — créneaux de réservation
      ------------------------------------------------------------
      La salle est ouverte du jeudi au mardi ; la CUISINE sert
-     déjeuner 12h00–15h00 et dîner 18h00–22h00. On propose donc des
-     créneaux (dernière prise de commande ~30 min avant la fermeture
-     de la cuisine), et on bloque seulement le mercredi (fermeture salle).
+     déjeuner 12h15–14h30 et dîner 18h00–21h30 (Bastien, 28/12/2026). On propose donc des
+     créneaux jusqu.à la dernière prise de commande
+     et on bloque seulement le mercredi (fermeture salle).
      Le mardi soir est une soirée spéciale avec DJ Kavari : carte et
      menus classiques restent disponibles, déjeuner et dîner servis
-     comme les autres jours, avec des créneaux du soir étendus jusqu'à minuit.
+     comme les autres jours, mêmes créneaux du soir.
      ============================================================ */
   var JOURS_FERMES = [3]; // 0=dimanche … 3=mercredi
   var SERVICES = {
-    dejeuner: ["12:00", "12:30", "13:00", "13:30", "14:00", "14:30"],
+    dejeuner: ["12:15", "12:30", "13:00", "13:30", "14:00", "14:30"],
     diner:    ["18:00", "18:30", "19:00", "19:30", "20:00", "20:30", "21:00", "21:30"],
-    diner_mardi: ["18:00", "18:30", "19:00", "19:30", "20:00", "20:30", "21:00", "21:30", "22:00", "22:30", "23:00", "23:30"]
+    diner_mardi: ["18:00", "18:30", "19:00", "19:30", "20:00", "20:30", "21:00", "21:30"]
   };
 
   var infos = null;

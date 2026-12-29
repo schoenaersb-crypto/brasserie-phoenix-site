@@ -49,28 +49,28 @@ T = {
 }
 FAQ = {
  'fr': [('Où se trouve la Brasserie Phoenix ?', "Av. Desiderio Rodríguez 37, local 10, 03185 Torrevieja (Alicante, Espagne), en bord de mer, avec une terrasse vitrée face à la Méditerranée."),
-        ("Quels sont les horaires ?", "Du jeudi au mardi, midi et soir ; fermé le mercredi. Cuisine de 12 h à 15 h et de 18 h à 22 h ; bar et salle de 11 h à minuit."),
+        ("Quels sont les horaires ?", "Du jeudi au mardi, midi et soir ; fermé le mercredi. Midi de 12 h 15 à 15 h (cuisine jusqu'à 14 h 30), soir de 18 h à 21 h 30."),
         ("Quel type de cuisine ?", "Une cuisine franco-belge bistronomique : viandes grillées sur pierre de lave (bœuf galicien, argentin, belge, porc Duroc), fruits de mer, poissons, Pâtes Maison et desserts maison."),
         ("Y a-t-il un menu dégustation ?", "Oui : un Menu Dégustation en 5 temps à 37,50 € (deux entrées, un poisson, une viande et un dessert), qui évolue régulièrement selon le marché et les saisons, avec accords vins en 3 ou 5 verres."),
         ("Comment réserver ?", "Par téléphone ou WhatsApp au +34 744 62 29 75, ou depuis notre site."),
         ("Y a-t-il un menu enfant ?", "Oui, des plats enfants à 12 € (burger, nuggets, pâtes)."),
         ("Que se passe-t-il le mardi soir ?", "Soirée spéciale avec DJ Kavari, avec la carte complète.")],
  'es': [('¿Dónde está la Brasserie Phoenix?', 'En la Av. Desiderio Rodríguez 37, local 10, 03185 Torrevieja (Alicante), en primera línea de mar, con terraza acristalada frente al Mediterráneo.'),
-        ('¿Cuál es el horario?', 'De jueves a martes, mediodía y noche; cerrado los miércoles. Cocina de 12:00 a 15:00 y de 18:00 a 22:00; bar y sala de 11:00 a 00:00.'),
+        ('¿Cuál es el horario?', 'De jueves a martes, mediodía y noche; cerrado los miércoles. Mediodía de 12:15 a 15:00 (cocina hasta las 14:30), noche de 18:00 a 21:30.'),
         ('¿Qué tipo de cocina tienen?', 'Cocina franco-belga bistronómica: carnes a la piedra volcánica (ternera gallega, argentina, belga, cerdo Duroc), marisco, pescado, pasta fresca casera y postres caseros.'),
         ('¿Tienen menú degustación?', 'Sí: un Menú Degustación de 5 tiempos por 37,50 € (dos entrantes, un pescado, una carne y un postre), que cambia con regularidad según el mercado y la temporada, con maridaje de 3 o 5 copas.'),
         ('¿Cómo reservar?', 'Por teléfono o WhatsApp al +34 744 62 29 75, o desde nuestra web.'),
         ('¿Hay menú infantil?', 'Sí, platos infantiles a 12 € (hamburguesa, nuggets, pasta).'),
         ('¿Qué pasa los martes por la noche?', 'Velada especial con DJ Kavari, con la carta completa.')],
  'en': [('Where is Brasserie Phoenix?', 'Av. Desiderio Rodríguez 37, local 10, 03185 Torrevieja (Alicante, Spain), right on the seafront, with a glass-walled terrace facing the Mediterranean.'),
-        ('What are the opening hours?', 'Thursday to Tuesday, lunch and dinner; closed on Wednesdays. Kitchen 12:00–15:00 and 18:00–22:00; bar and dining room 11:00–midnight.'),
+        ('What are the opening hours?', 'Thursday to Tuesday, lunch and dinner; closed on Wednesdays. Lunch 12:15–15:00 (kitchen until 14:30), dinner 18:00–21:30.'),
         ('What kind of food do you serve?', 'French-Belgian bistronomic cooking: meat grilled on lava stone (Galician, Argentinian and Belgian beef, Duroc pork), seafood, fish, homemade fresh pasta and homemade desserts.'),
         ('Do you have a tasting menu?', 'Yes: a 5-course Tasting Menu at €37.50 (two starters, a fish, a meat and a dessert) that changes regularly with the market and the seasons, with 3 or 5 glass wine pairings.'),
         ('How do I book?', 'By phone or WhatsApp on +34 744 62 29 75, or through our website.'),
         ("Is there a children's menu?", "Yes, children's dishes at €12 (burger, nuggets, pasta)."),
         ('What happens on Tuesday evenings?', 'A special night with DJ Kavari, with the full menu available.')],
  'nl': [('Waar ligt Brasserie Phoenix?', 'Av. Desiderio Rodríguez 37, local 10, 03185 Torrevieja (Alicante, Spanje), direct aan zee, met een overdekt terras aan de Middellandse Zee.'),
-        ('Wat zijn de openingstijden?', 'Van donderdag tot dinsdag, lunch en diner; gesloten op woensdag. Keuken 12:00–15:00 en 18:00–22:00; bar en zaal 11:00–00:00.'),
+        ('Wat zijn de openingstijden?', 'Van donderdag tot dinsdag, lunch en diner; gesloten op woensdag. Middag 12:15–15:00 (keuken tot 14:30), avond 18:00–21:30.'),
         ('Welke keuken?', 'Frans-Belgische bistronomische keuken: vlees op lavasteen (Galicisch, Argentijns en Belgisch rundvlees, Duroc-varken), zeevruchten, vis, huisgemaakte verse pasta en desserts.'),
         ('Is er een degustatiemenu?', 'Ja: een degustatiemenu in 5 gangen voor € 37,50 (twee voorgerechten, vis, vlees en dessert) dat regelmatig wisselt met de markt en de seizoenen, met wijnarrangement van 3 of 5 glazen.'),
         ('Hoe reserveren?', 'Telefonisch of via WhatsApp op +34 744 62 29 75, of via onze website.'),
@@ -154,8 +154,8 @@ def jsonld(lg):
         'award': 'Restaurant Guru — Recommended 2026',
         'sameAs': list(infos['reseaux'].values()) + [infos['maps']],
         'openingHoursSpecification': [
-            {'@type': 'OpeningHoursSpecification', 'dayOfWeek': ['Thursday', 'Friday', 'Saturday', 'Sunday', 'Monday', 'Tuesday'], 'opens': '12:00', 'closes': '15:00'},
-            {'@type': 'OpeningHoursSpecification', 'dayOfWeek': ['Thursday', 'Friday', 'Saturday', 'Sunday', 'Monday', 'Tuesday'], 'opens': '18:00', 'closes': '22:00'}],
+            {'@type': 'OpeningHoursSpecification', 'dayOfWeek': ['Thursday', 'Friday', 'Saturday', 'Sunday', 'Monday', 'Tuesday'], 'opens': '12:15', 'closes': '15:00'},
+            {'@type': 'OpeningHoursSpecification', 'dayOfWeek': ['Thursday', 'Friday', 'Saturday', 'Sunday', 'Monday', 'Tuesday'], 'opens': '18:00', 'closes': '21:30'}],
         # Fermetures de journée entière (infos.json → fermetures_exceptionnelles) : horaires exceptionnels pour Google.
         'specialOpeningHoursSpecification': [
             {'@type': 'OpeningHoursSpecification', 'validFrom': x['date'], 'validThrough': x['date'], 'opens': '00:00', 'closes': '00:00'}
@@ -229,7 +229,7 @@ def llms():
            '> French-Belgian bistronomic brasserie on the seafront in Torrevieja (Alicante, Spain): meat grilled at the table on lava stone, seafood, homemade fresh pasta, 5-course Tasting Menu at €37.50, glass-walled terrace facing the Mediterranean.', '',
            '- Address: Av. Desiderio Rodríguez 37, local 10, 03185 Torrevieja, Alicante, Spain',
            '- Phone / WhatsApp (reservations): +34 744 62 29 75', f'- Email: {infos["email"]}',
-           '- Open: Thursday to Tuesday, lunch (kitchen 12:00–15:00) and dinner (kitchen 18:00–22:00); closed Wednesday. Bar 11:00–00:00.',
+           '- Open: Thursday to Tuesday, lunch 12:15–15:00 (kitchen until 14:30) and dinner 18:00–21:30; closed Wednesday.',
            *([f"- Exceptional closures: {', '.join(x['date'] for x in infos.get('fermetures_exceptionnelles', {}).get('dates', []) if not x.get('services') and x.get('motif') != 'complet' and x['date'] >= datetime.date.today().isoformat())}."]
              if any(not x.get('services') and x.get('motif') != 'complet' and x['date'] >= datetime.date.today().isoformat() for x in infos.get('fermetures_exceptionnelles', {}).get('dates', [])) else []),
            '- Tuesday evening: special night with DJ Kavari (full menu).',
