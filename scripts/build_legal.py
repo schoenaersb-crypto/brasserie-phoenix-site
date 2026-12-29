@@ -13,7 +13,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 MAJ = '29/12/2026'
 
 A_COMPLETER = {
-    'nif': None,            # NIF de Brasserie Phoenix S.L. (B-xxxxxxxx)
+    'nif': 'B70762422',            # NIF de Brasserie Phoenix S.L. (B-xxxxxxxx)
     'registre': None,       # Registro Mercantil de Alicante : tomo, folio, hoja
     'conservation_resa': None,   # ex. « 1 an » : durée de conservation des demandes de réservation
     'conservation_club': None,   # ex. « jusqu'à la désinscription, puis 1 an »
